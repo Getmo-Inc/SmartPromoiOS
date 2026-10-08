@@ -51,6 +51,9 @@ xcodebuild -create-xcframework \
 -framework ./output/SmartPromo-iphoneos.xcarchive/Products/Library/Frameworks/SmartPromo.framework \
 -output ./output/SmartPromo.xcframework
 
+# Sign the shipped xcframeworks
+bash sign.sh
+
 # Stage the rebuilt xcframeworks in git
 git add -A SmartPromoCore.xcframework SmartPromoShared.xcframework output
 
