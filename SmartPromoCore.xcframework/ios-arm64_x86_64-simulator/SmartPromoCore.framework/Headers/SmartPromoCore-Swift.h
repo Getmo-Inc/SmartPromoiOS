@@ -435,6 +435,9 @@ SWIFT_CLASS("_TtC14SmartPromoCore16FSPBaseOptInView")
 
 SWIFT_CLASS("_TtC14SmartPromoCore18FSPCartBottomSheet")
 @interface FSPCartBottomSheet : NSObject
+/// Called once a redeem went through and the campaign was fetched again, so the screen under the
+/// sheet can repaint the balance and the catalog the order moved.
+@property (nonatomic, copy) void (^ _Nullable onRedeemed)(void);
 - (void)showAbove:(UIViewController * _Nonnull)above;
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
@@ -477,25 +480,22 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) Class _Nonnull layer
 
 @class UILabel;
 @class UIImageView;
+@class NSAttributedString;
 SWIFT_CLASS("_TtC14SmartPromoCore20FSPFeatureHeaderView")
 @interface FSPFeatureHeaderView : UIView
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) CGFloat contentHeight;)
-+ (CGFloat)contentHeight SWIFT_WARN_UNUSED_RESULT;
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) CGFloat contentTopPadding;)
-+ (CGFloat)contentTopPadding SWIFT_WARN_UNUSED_RESULT;
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) CGFloat contentBottomPadding;)
-+ (CGFloat)contentBottomPadding SWIFT_WARN_UNUSED_RESULT;
 @property (nonatomic, readonly, strong) UILabel * _Nonnull headnoteLabel;
 @property (nonatomic, readonly, strong) UILabel * _Nonnull titleLabel;
 @property (nonatomic, readonly, strong) UILabel * _Nonnull messageLabel;
 @property (nonatomic, readonly, strong) UIImageView * _Nonnull iconView;
 @property (nonatomic, readonly, strong) FSPCircularProgressBarView * _Nonnull progressView;
+/// The message is campaign HTML, and its own <code>text-align</code> would pull it away from the headnote and
+/// title it sits under, so every line goes on the leading edge.
+@property (nonatomic, strong) NSAttributedString * _Nullable message;
 - (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
 @end
 
 @class UIFont;
-@class NSAttributedString;
 SWIFT_CLASS("_TtC14SmartPromoCore13FSPHTMLParser")
 @interface FSPHTMLParser : NSObject
 + (NSAttributedString * _Nullable)parseNativeWithHtml:(NSString * _Nonnull)html font:(UIFont * _Nullable)font alignment:(NSTextAlignment)alignment SWIFT_WARN_UNUSED_RESULT;
@@ -586,7 +586,10 @@ SWIFT_CLASS("_TtC14SmartPromoCore16FSPPrizeCardView")
 @property (nonatomic, copy) void (^ _Nullable onAction)(SPSFSPPrizeItem * _Nonnull);
 - (nonnull instancetype)initWithAxis:(UILayoutConstraintAxis)axis OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
-- (nonnull instancetype)bind:(SPSFSPPrizeItem * _Nonnull)prize hasCart:(BOOL)hasCart themed:(id <FSPThemed> _Nonnull)themed;
+/// <code>actionTitle</code> is the add button’s label; nil leaves the card without one.
+- (nonnull instancetype)bind:(SPSFSPPrizeItem * _Nonnull)prize actionTitle:(NSString * _Nullable)actionTitle themed:(id <FSPThemed> _Nonnull)themed;
+/// The height a grid tile needs to show <code>prize</code> at <code>width</code>, without the room of what it does not show.
++ (CGFloat)tileHeightOf:(SPSFSPPrizeItem * _Nonnull)prize actionTitle:(NSString * _Nullable)actionTitle themed:(id <FSPThemed> _Nonnull)themed width:(CGFloat)width SWIFT_WARN_UNUSED_RESULT;
 - (nonnull instancetype)initWithFrame:(CGRect)frame SWIFT_UNAVAILABLE;
 @end
 
@@ -594,7 +597,7 @@ SWIFT_CLASS("_TtC14SmartPromoCore12FSPPrizeCell")
 @interface FSPPrizeCell : UICollectionViewCell
 - (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
-- (nonnull instancetype)bind:(SPSFSPPrizeItem * _Nonnull)prize hasCart:(BOOL)hasCart themed:(id <FSPThemed> _Nonnull)themed onAction:(void (^ _Nonnull)(SPSFSPPrizeItem * _Nonnull))onAction;
+- (nonnull instancetype)bind:(SPSFSPPrizeItem * _Nonnull)prize actionTitle:(NSString * _Nullable)actionTitle themed:(id <FSPThemed> _Nonnull)themed onAction:(void (^ _Nonnull)(SPSFSPPrizeItem * _Nonnull))onAction;
 @end
 
 SWIFT_CLASS("_TtC14SmartPromoCore16FSPPrizeGridCell")
@@ -614,10 +617,13 @@ SWIFT_CLASS("_TtC14SmartPromoCore29FSPPrizeHistoryViewController")
 @end
 
 @class UITableView;
+@interface FSPPrizeHistoryViewController (SWIFT_EXTENSION(SmartPromoCore)) <UITableViewDelegate>
+- (UIView * _Nullable)tableView:(UITableView * _Nonnull)tableView viewForHeaderInSection:(NSInteger)section SWIFT_WARN_UNUSED_RESULT;
+@end
+
 @class NSIndexPath;
 @class UITableViewCell;
 @interface FSPPrizeHistoryViewController (SWIFT_EXTENSION(SmartPromoCore)) <UITableViewDataSource>
-- (UIView * _Nullable)tableView:(UITableView * _Nonnull)tableView viewForHeaderInSection:(NSInteger)section SWIFT_WARN_UNUSED_RESULT;
 /// A consumer who has redeemed nothing still reaches the screen from the home card, so the
 /// empty copy takes the single row the timeline would have had.
 - (NSInteger)tableView:(UITableView * _Nonnull)tableView numberOfRowsInSection:(NSInteger)section SWIFT_WARN_UNUSED_RESULT;
@@ -648,7 +654,7 @@ SWIFT_CLASS("_TtC14SmartPromoCore17FSPPrizeStampCell")
 - (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
 - (nonnull instancetype)bindStamped:(BOOL)stamped points:(NSInteger)points themed:(id <FSPThemed> _Nonnull)themed;
-- (nonnull instancetype)bindPrize:(SPSFSPPrizeItem * _Nonnull)prize alsoHolding:(NSInteger)otherPrizes selected:(BOOL)selected themed:(id <FSPThemed> _Nonnull)themed;
+- (nonnull instancetype)bindPrize:(SPSFSPPrizeItem * _Nonnull)prize selected:(BOOL)selected themed:(id <FSPThemed> _Nonnull)themed;
 @end
 
 @class UIEvent;
@@ -1143,6 +1149,9 @@ SWIFT_CLASS("_TtC14SmartPromoCore16FSPBaseOptInView")
 
 SWIFT_CLASS("_TtC14SmartPromoCore18FSPCartBottomSheet")
 @interface FSPCartBottomSheet : NSObject
+/// Called once a redeem went through and the campaign was fetched again, so the screen under the
+/// sheet can repaint the balance and the catalog the order moved.
+@property (nonatomic, copy) void (^ _Nullable onRedeemed)(void);
 - (void)showAbove:(UIViewController * _Nonnull)above;
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
@@ -1185,25 +1194,22 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) Class _Nonnull layer
 
 @class UILabel;
 @class UIImageView;
+@class NSAttributedString;
 SWIFT_CLASS("_TtC14SmartPromoCore20FSPFeatureHeaderView")
 @interface FSPFeatureHeaderView : UIView
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) CGFloat contentHeight;)
-+ (CGFloat)contentHeight SWIFT_WARN_UNUSED_RESULT;
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) CGFloat contentTopPadding;)
-+ (CGFloat)contentTopPadding SWIFT_WARN_UNUSED_RESULT;
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) CGFloat contentBottomPadding;)
-+ (CGFloat)contentBottomPadding SWIFT_WARN_UNUSED_RESULT;
 @property (nonatomic, readonly, strong) UILabel * _Nonnull headnoteLabel;
 @property (nonatomic, readonly, strong) UILabel * _Nonnull titleLabel;
 @property (nonatomic, readonly, strong) UILabel * _Nonnull messageLabel;
 @property (nonatomic, readonly, strong) UIImageView * _Nonnull iconView;
 @property (nonatomic, readonly, strong) FSPCircularProgressBarView * _Nonnull progressView;
+/// The message is campaign HTML, and its own <code>text-align</code> would pull it away from the headnote and
+/// title it sits under, so every line goes on the leading edge.
+@property (nonatomic, strong) NSAttributedString * _Nullable message;
 - (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
 @end
 
 @class UIFont;
-@class NSAttributedString;
 SWIFT_CLASS("_TtC14SmartPromoCore13FSPHTMLParser")
 @interface FSPHTMLParser : NSObject
 + (NSAttributedString * _Nullable)parseNativeWithHtml:(NSString * _Nonnull)html font:(UIFont * _Nullable)font alignment:(NSTextAlignment)alignment SWIFT_WARN_UNUSED_RESULT;
@@ -1294,7 +1300,10 @@ SWIFT_CLASS("_TtC14SmartPromoCore16FSPPrizeCardView")
 @property (nonatomic, copy) void (^ _Nullable onAction)(SPSFSPPrizeItem * _Nonnull);
 - (nonnull instancetype)initWithAxis:(UILayoutConstraintAxis)axis OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
-- (nonnull instancetype)bind:(SPSFSPPrizeItem * _Nonnull)prize hasCart:(BOOL)hasCart themed:(id <FSPThemed> _Nonnull)themed;
+/// <code>actionTitle</code> is the add button’s label; nil leaves the card without one.
+- (nonnull instancetype)bind:(SPSFSPPrizeItem * _Nonnull)prize actionTitle:(NSString * _Nullable)actionTitle themed:(id <FSPThemed> _Nonnull)themed;
+/// The height a grid tile needs to show <code>prize</code> at <code>width</code>, without the room of what it does not show.
++ (CGFloat)tileHeightOf:(SPSFSPPrizeItem * _Nonnull)prize actionTitle:(NSString * _Nullable)actionTitle themed:(id <FSPThemed> _Nonnull)themed width:(CGFloat)width SWIFT_WARN_UNUSED_RESULT;
 - (nonnull instancetype)initWithFrame:(CGRect)frame SWIFT_UNAVAILABLE;
 @end
 
@@ -1302,7 +1311,7 @@ SWIFT_CLASS("_TtC14SmartPromoCore12FSPPrizeCell")
 @interface FSPPrizeCell : UICollectionViewCell
 - (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
-- (nonnull instancetype)bind:(SPSFSPPrizeItem * _Nonnull)prize hasCart:(BOOL)hasCart themed:(id <FSPThemed> _Nonnull)themed onAction:(void (^ _Nonnull)(SPSFSPPrizeItem * _Nonnull))onAction;
+- (nonnull instancetype)bind:(SPSFSPPrizeItem * _Nonnull)prize actionTitle:(NSString * _Nullable)actionTitle themed:(id <FSPThemed> _Nonnull)themed onAction:(void (^ _Nonnull)(SPSFSPPrizeItem * _Nonnull))onAction;
 @end
 
 SWIFT_CLASS("_TtC14SmartPromoCore16FSPPrizeGridCell")
@@ -1322,10 +1331,13 @@ SWIFT_CLASS("_TtC14SmartPromoCore29FSPPrizeHistoryViewController")
 @end
 
 @class UITableView;
+@interface FSPPrizeHistoryViewController (SWIFT_EXTENSION(SmartPromoCore)) <UITableViewDelegate>
+- (UIView * _Nullable)tableView:(UITableView * _Nonnull)tableView viewForHeaderInSection:(NSInteger)section SWIFT_WARN_UNUSED_RESULT;
+@end
+
 @class NSIndexPath;
 @class UITableViewCell;
 @interface FSPPrizeHistoryViewController (SWIFT_EXTENSION(SmartPromoCore)) <UITableViewDataSource>
-- (UIView * _Nullable)tableView:(UITableView * _Nonnull)tableView viewForHeaderInSection:(NSInteger)section SWIFT_WARN_UNUSED_RESULT;
 /// A consumer who has redeemed nothing still reaches the screen from the home card, so the
 /// empty copy takes the single row the timeline would have had.
 - (NSInteger)tableView:(UITableView * _Nonnull)tableView numberOfRowsInSection:(NSInteger)section SWIFT_WARN_UNUSED_RESULT;
@@ -1356,7 +1368,7 @@ SWIFT_CLASS("_TtC14SmartPromoCore17FSPPrizeStampCell")
 - (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
 - (nonnull instancetype)bindStamped:(BOOL)stamped points:(NSInteger)points themed:(id <FSPThemed> _Nonnull)themed;
-- (nonnull instancetype)bindPrize:(SPSFSPPrizeItem * _Nonnull)prize alsoHolding:(NSInteger)otherPrizes selected:(BOOL)selected themed:(id <FSPThemed> _Nonnull)themed;
+- (nonnull instancetype)bindPrize:(SPSFSPPrizeItem * _Nonnull)prize selected:(BOOL)selected themed:(id <FSPThemed> _Nonnull)themed;
 @end
 
 @class UIEvent;

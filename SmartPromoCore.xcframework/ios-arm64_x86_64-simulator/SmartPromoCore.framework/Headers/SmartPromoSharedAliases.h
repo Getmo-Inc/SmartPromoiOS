@@ -263,6 +263,14 @@ FSP_PARSING_INTERFACE(SPSFSPConfig)
 #define FSPSharedPrizeHistoryViewModel   SPSFSPSharedPrizeHistoryViewModel
 #define FSPSharedPrizesViewModel         SPSFSPSharedPrizesViewModel
 #define FSPSharedPrizesViewModelState    SPSFSPSharedPrizesViewModelState
+#define FSPSharedPrizesViewModelStamp    SPSFSPSharedPrizesViewModelStamp
+#define FSPSharedPrizesViewModelTap      SPSFSPSharedPrizesViewModelTap
+#define FSPSharedPrizesViewModelDestination SPSFSPSharedPrizesViewModelDestination
+#define FSPSharedPrizesViewModelAfterDetail SPSFSPSharedPrizesViewModelAfterDetail
+#define FSPSharedPrizesViewModelDetailTap SPSFSPSharedPrizesViewModelDetailTap
+#define FSPSharedInstantPrizeViewModel   SPSFSPSharedInstantPrizeViewModel
+#define FSPSharedInstantPrizeViewModelPlay SPSFSPSharedInstantPrizeViewModelPlay
+#define FSPSharedInstantPrizeViewModelAction SPSFSPSharedInstantPrizeViewModelAction
 
 /// Kotlin default arguments do not cross to ObjC, so the no-provider form has to be declared here
 /// rather than every call site passing an explicit `nil`. Not `+new`: `SPSBase` marks that
@@ -273,6 +281,10 @@ FSP_PARSING_INTERFACE(SPSFSPConfig)
 
 @interface SPSFSPSharedPrizesViewModel (Convenience)
 + (nonnull instancetype)makeWithAction:(nullable NSString *)action;
+@end
+
+@interface SPSFSPSharedInstantPrizeViewModel (Convenience)
++ (nonnull instancetype)makeWithPrize:(nonnull SPSFSPPrize *)prize qrcode:(nullable NSString *)qrcode;
 @end
 
 // MARK: - Response typedefs

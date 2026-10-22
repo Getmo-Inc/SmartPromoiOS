@@ -19,6 +19,8 @@ typedef void (^FSPAction)(NSString* action);
 @property BOOL customViewsNoPadding;
 @property UIView* frontView;
 @property FSPAction onTap;
+/// The generic error: the coordinator leaves it out when the failure ended the consumer's session.
+@property BOOL isError;
 
 + (nonnull FSPPromptItem*) instanceWithPrompt: (nonnull FSPPrompt*) prompt;
 + (nonnull FSPPromptItem*) errorWithOnTap:(nullable FSPAction)onTap NS_SWIFT_NAME(error(onTap:));

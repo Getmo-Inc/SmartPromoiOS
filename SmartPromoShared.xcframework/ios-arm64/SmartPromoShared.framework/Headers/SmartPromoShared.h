@@ -6,7 +6,7 @@
 #import <Foundation/NSString.h>
 #import <Foundation/NSValue.h>
 
-@class NSDate, SPSFSPAPIServiceImplCompanion, SPSFSPAddress, SPSFSPAddressCompanion, SPSFSPAuthRequired, SPSFSPAuthRequiredCompanion, SPSFSPCampaign, SPSFSPCampaignCompanion, SPSFSPCampaignContact, SPSFSPCampaignContactCompanion, SPSFSPCampaignContext, SPSFSPCampaignContextCompanion, SPSFSPCampaignItem, SPSFSPCampaignItemCompanion, SPSFSPCampaignStatus, SPSFSPCampaignWinner, SPSFSPCampaignWinnerCompanion, SPSFSPCaptureAction, SPSFSPCaptureMode, SPSFSPCartEntry, SPSFSPCartState, SPSFSPConfig, SPSFSPConfigCompanion, SPSFSPConfigMessages, SPSFSPConfigMessagesCompanion, SPSFSPConfigViews, SPSFSPConfigViewsCart, SPSFSPConfigViewsCartCompanion, SPSFSPConfigViewsCompanion, SPSFSPConfigViewsHome, SPSFSPConfigViewsHomeCompanion, SPSFSPConfigViewsInstantPrizes, SPSFSPConfigViewsInstantPrizesCompanion, SPSFSPConfigViewsOptInAuth, SPSFSPConfigViewsOptInAuthCompanion, SPSFSPConfigViewsOptInForm, SPSFSPConfigViewsOptInFormCompanion, SPSFSPConfigViewsOptInId, SPSFSPConfigViewsOptInIdCompanion, SPSFSPConfigViewsPrizes, SPSFSPConfigViewsPrizesCompanion, SPSFSPConfigViewsReceipt, SPSFSPConfigViewsReceiptCompanion, SPSFSPConfigViewsReceiptConfirm, SPSFSPConfigViewsReceiptConfirmCompanion, SPSFSPConfigViewsReceiptConfirmRecommendSeller, SPSFSPConfigViewsReceiptConfirmRecommendSellerCompanion, SPSFSPConfigViewsReceipts, SPSFSPConfigViewsReceiptsCompanion, SPSFSPConfigViewsRedemptions, SPSFSPConfigViewsRedemptionsCompanion, SPSFSPConfigViewsState, SPSFSPConfigViewsStateCompanion, SPSFSPConsumerCore, SPSFSPConsumerCoreCompanion, SPSFSPConsumerFields, SPSFSPCryptoServiceShared, SPSFSPDateSerializer, SPSFSPDoubleFormat, SPSFSPFeatureCard, SPSFSPFeatureCardCompanion, SPSFSPFileDataPart, SPSFSPGenericItem, SPSFSPGenericItemCompanion, SPSFSPGenre, SPSFSPGenreCompanion, SPSFSPInstantPrize, SPSFSPInstantPrizeCompanion, SPSFSPInstantPrizeItem, SPSFSPInstantPrizeItemCompanion, SPSFSPInstantPrizeType, SPSFSPJsonBridge, SPSFSPLink, SPSFSPLinkCompanion, SPSFSPLogger, SPSFSPLoggerShared, SPSFSPLottie, SPSFSPLottieCompanion, SPSFSPLottieFeature, SPSFSPPaymentParameters, SPSFSPPaymentParametersCompanion, SPSFSPPlatform, SPSFSPPrize, SPSFSPPrizeCompanion, SPSFSPPrizeItem, SPSFSPPrizeItemCompanion, SPSFSPPrizeItemDetail, SPSFSPPrizeItemDetailCompanion, SPSFSPPrizeItemDetailFSPGroup, SPSFSPPrizeItemDetailFSPGroupCompanion, SPSFSPPrizeLayout, SPSFSPPrizeLayoutCompanion, SPSFSPPrizeSection, SPSFSPPrizeSectionCompanion, SPSFSPPrompt, SPSFSPPromptCompanion, SPSFSPPromptContent, SPSFSPPromptContentAlignment, SPSFSPPromptContentCompanion, SPSFSPPromptContentType, SPSFSPPromptInput, SPSFSPPromptInputAdmission, SPSFSPPromptInputCompanion, SPSFSPPromptInputType, SPSFSPReceipt, SPSFSPReceiptCompanion, SPSFSPReceiptSection, SPSFSPReceiptSectionCompanion, SPSFSPReceiptStatus, SPSFSPRedemptions, SPSFSPRedemptionsCompanion, SPSFSPResponse<T>, SPSFSPResponseFailed<T>, SPSFSPResponseSuccess<T>, SPSFSPRoute, SPSFSPRouteCompanion, SPSFSPSeller, SPSFSPSellerCompanion, SPSFSPServiceProviderCompanion, SPSFSPSharedCampaignViewModel<State>, SPSFSPSharedCartViewModelRow, SPSFSPSharedCartViewModelState, SPSFSPSharedPrizeHistoryViewModelEntry, SPSFSPSharedPrizeHistoryViewModelState, SPSFSPSharedPrizesViewModelState, SPSFSPSharedReceiptCaptureViewModelState, SPSFSPSharedSmartPromo, SPSFSPSharedSmartPromoCompanion, SPSFSPSharedStoreService, SPSFSPSharedViewModel<State>, SPSFSPSignUpResponse, SPSFSPSignUpResponseCompanion, SPSFSPStatement, SPSFSPStatementCompanion, SPSFSPStatementItem, SPSFSPStatementItemCompanion, SPSFSPStoreKey, SPSFSPStringFormat, SPSFSPStringFormatMask, SPSFSPSurvey, SPSFSPSurveyCompanion, SPSFSPTemplate, SPSFSPTestNetworkConfig, SPSFSPTokenResponse, SPSFSPTokenResponseCompanion, SPSFSPZipCodeAddress, SPSFSPZipCodeAddressCompanion, SPSFSPrizeStatus, SPSKotlinAbstractCoroutineContextElement, SPSKotlinAbstractCoroutineContextKey<B, E>, SPSKotlinArray<T>, SPSKotlinByteArray, SPSKotlinByteIterator, SPSKotlinCancellationException, SPSKotlinEnum<E>, SPSKotlinEnumCompanion, SPSKotlinException, SPSKotlinIllegalStateException, SPSKotlinKTypeProjection, SPSKotlinKTypeProjectionCompanion, SPSKotlinKVariance, SPSKotlinNothing, SPSKotlinRuntimeException, SPSKotlinThrowable, SPSKotlinUnit, SPSKotlinx_coroutines_coreCoroutineDispatcher, SPSKotlinx_coroutines_coreCoroutineDispatcherKey, SPSKotlinx_datetimeDayOfWeek, SPSKotlinx_datetimeDayOfWeekNames, SPSKotlinx_datetimeDayOfWeekNamesCompanion, SPSKotlinx_datetimeLocalDate, SPSKotlinx_datetimeLocalDateCompanion, SPSKotlinx_datetimeLocalDateProgression, SPSKotlinx_datetimeLocalDateProgressionCompanion, SPSKotlinx_datetimeLocalDateRange, SPSKotlinx_datetimeLocalDateRangeCompanion, SPSKotlinx_datetimeMonth, SPSKotlinx_datetimeMonthNames, SPSKotlinx_datetimeMonthNamesCompanion, SPSKotlinx_datetimePadding, SPSKotlinx_io_coreBuffer, SPSKotlinx_serialization_coreSerialKind, SPSKotlinx_serialization_coreSerializersModule, SPSKotlinx_serialization_jsonClassDiscriminatorMode, SPSKotlinx_serialization_jsonJson, SPSKotlinx_serialization_jsonJsonConfiguration, SPSKotlinx_serialization_jsonJsonDefault, SPSKotlinx_serialization_jsonJsonElement, SPSKotlinx_serialization_jsonJsonElementCompanion, SPSKtor_client_coreHttpClient, SPSKtor_client_coreHttpClientCall, SPSKtor_client_coreHttpClientCallCompanion, SPSKtor_client_coreHttpClientConfig<T>, SPSKtor_client_coreHttpClientEngineConfig, SPSKtor_client_coreHttpReceivePipeline, SPSKtor_client_coreHttpReceivePipelinePhases, SPSKtor_client_coreHttpRequestBuilder, SPSKtor_client_coreHttpRequestBuilderCompanion, SPSKtor_client_coreHttpRequestData, SPSKtor_client_coreHttpRequestPipeline, SPSKtor_client_coreHttpRequestPipelinePhases, SPSKtor_client_coreHttpResponse, SPSKtor_client_coreHttpResponseContainer, SPSKtor_client_coreHttpResponseData, SPSKtor_client_coreHttpResponsePipeline, SPSKtor_client_coreHttpResponsePipelinePhases, SPSKtor_client_coreHttpSendPipeline, SPSKtor_client_coreHttpSendPipelinePhases, SPSKtor_client_coreProxyConfig, SPSKtor_eventsEventDefinition<T>, SPSKtor_eventsEvents, SPSKtor_httpContentType, SPSKtor_httpContentTypeCompanion, SPSKtor_httpHeaderValueParam, SPSKtor_httpHeaderValueWithParameters, SPSKtor_httpHeaderValueWithParametersCompanion, SPSKtor_httpHeadersBuilder, SPSKtor_httpHttpMethod, SPSKtor_httpHttpMethodCompanion, SPSKtor_httpHttpProtocolVersion, SPSKtor_httpHttpProtocolVersionCompanion, SPSKtor_httpHttpStatusCode, SPSKtor_httpHttpStatusCodeCompanion, SPSKtor_httpOutgoingContent, SPSKtor_httpURLBuilder, SPSKtor_httpURLBuilderCompanion, SPSKtor_httpURLProtocol, SPSKtor_httpURLProtocolCompanion, SPSKtor_httpUrl, SPSKtor_httpUrlCompanion, SPSKtor_utilsAttributeKey<T>, SPSKtor_utilsGMTDate, SPSKtor_utilsGMTDateCompanion, SPSKtor_utilsMonth, SPSKtor_utilsMonthCompanion, SPSKtor_utilsPipeline<TSubject, TContext>, SPSKtor_utilsPipelinePhase, SPSKtor_utilsStringValuesBuilderImpl, SPSKtor_utilsTypeInfo, SPSKtor_utilsWeekDay, SPSKtor_utilsWeekDayCompanion, SPSSmartPromoEvents;
+@class NSDate, SPSFSPAPIServiceImplCompanion, SPSFSPAddress, SPSFSPAddressCompanion, SPSFSPAuthRequired, SPSFSPAuthRequiredCompanion, SPSFSPCampaign, SPSFSPCampaignCompanion, SPSFSPCampaignContact, SPSFSPCampaignContactCompanion, SPSFSPCampaignContext, SPSFSPCampaignContextCompanion, SPSFSPCampaignItem, SPSFSPCampaignItemCompanion, SPSFSPCampaignStatus, SPSFSPCampaignWinner, SPSFSPCampaignWinnerCompanion, SPSFSPCaptureAction, SPSFSPCaptureMode, SPSFSPCartEntry, SPSFSPCartState, SPSFSPConfig, SPSFSPConfigCompanion, SPSFSPConfigMessages, SPSFSPConfigMessagesCompanion, SPSFSPConfigViews, SPSFSPConfigViewsCart, SPSFSPConfigViewsCartCompanion, SPSFSPConfigViewsCompanion, SPSFSPConfigViewsHome, SPSFSPConfigViewsHomeCompanion, SPSFSPConfigViewsInstantPrizes, SPSFSPConfigViewsInstantPrizesCompanion, SPSFSPConfigViewsOptInAuth, SPSFSPConfigViewsOptInAuthCompanion, SPSFSPConfigViewsOptInForm, SPSFSPConfigViewsOptInFormCompanion, SPSFSPConfigViewsOptInId, SPSFSPConfigViewsOptInIdCompanion, SPSFSPConfigViewsPrizes, SPSFSPConfigViewsPrizesCompanion, SPSFSPConfigViewsReceipt, SPSFSPConfigViewsReceiptCompanion, SPSFSPConfigViewsReceiptConfirm, SPSFSPConfigViewsReceiptConfirmCompanion, SPSFSPConfigViewsReceiptConfirmRecommendSeller, SPSFSPConfigViewsReceiptConfirmRecommendSellerCompanion, SPSFSPConfigViewsReceipts, SPSFSPConfigViewsReceiptsCompanion, SPSFSPConfigViewsRedemptions, SPSFSPConfigViewsRedemptionsCompanion, SPSFSPConfigViewsState, SPSFSPConfigViewsStateCompanion, SPSFSPConsumerCore, SPSFSPConsumerCoreCompanion, SPSFSPConsumerFields, SPSFSPCryptoServiceShared, SPSFSPDateSerializer, SPSFSPDoubleFormat, SPSFSPFeatureCard, SPSFSPFeatureCardCompanion, SPSFSPFileDataPart, SPSFSPGenericItem, SPSFSPGenericItemCompanion, SPSFSPGenre, SPSFSPGenreCompanion, SPSFSPInstantPrize, SPSFSPInstantPrizeCompanion, SPSFSPInstantPrizeItem, SPSFSPInstantPrizeItemCompanion, SPSFSPInstantPrizeType, SPSFSPJsonBridge, SPSFSPLink, SPSFSPLinkCompanion, SPSFSPLogger, SPSFSPLoggerShared, SPSFSPLottie, SPSFSPLottieCompanion, SPSFSPLottieFeature, SPSFSPPaymentParameters, SPSFSPPaymentParametersCompanion, SPSFSPPlatform, SPSFSPPrize, SPSFSPPrizeCompanion, SPSFSPPrizeItem, SPSFSPPrizeItemCompanion, SPSFSPPrizeItemDetail, SPSFSPPrizeItemDetailCompanion, SPSFSPPrizeItemDetailFSPGroup, SPSFSPPrizeItemDetailFSPGroupCompanion, SPSFSPPrizeLayout, SPSFSPPrizeLayoutCompanion, SPSFSPPrizeSection, SPSFSPPrizeSectionCompanion, SPSFSPPrompt, SPSFSPPromptCompanion, SPSFSPPromptContent, SPSFSPPromptContentAlignment, SPSFSPPromptContentCompanion, SPSFSPPromptContentType, SPSFSPPromptInput, SPSFSPPromptInputAdmission, SPSFSPPromptInputCompanion, SPSFSPPromptInputType, SPSFSPReceipt, SPSFSPReceiptCompanion, SPSFSPReceiptSection, SPSFSPReceiptSectionCompanion, SPSFSPReceiptStatus, SPSFSPRedemptions, SPSFSPRedemptionsCompanion, SPSFSPResponse<T>, SPSFSPResponseFailed<T>, SPSFSPResponseSuccess<T>, SPSFSPRoute, SPSFSPRouteCompanion, SPSFSPSeller, SPSFSPSellerCompanion, SPSFSPServiceProviderCompanion, SPSFSPSharedCampaignViewModel<State>, SPSFSPSharedCartViewModelPromptTap, SPSFSPSharedCartViewModelRow, SPSFSPSharedCartViewModelState, SPSFSPSharedInstantPrizeViewModelAction, SPSFSPSharedInstantPrizeViewModelPlay, SPSFSPSharedPrizeHistoryViewModelEntry, SPSFSPSharedPrizeHistoryViewModelState, SPSFSPSharedPrizesViewModelAfterDetail, SPSFSPSharedPrizesViewModelDestination, SPSFSPSharedPrizesViewModelDetailTap, SPSFSPSharedPrizesViewModelStamp, SPSFSPSharedPrizesViewModelState, SPSFSPSharedPrizesViewModelTap, SPSFSPSharedReceiptCaptureViewModelState, SPSFSPSharedSmartPromo, SPSFSPSharedSmartPromoCompanion, SPSFSPSharedStoreService, SPSFSPSharedViewModel<State>, SPSFSPSignUpResponse, SPSFSPSignUpResponseCompanion, SPSFSPStatement, SPSFSPStatementCompanion, SPSFSPStatementItem, SPSFSPStatementItemCompanion, SPSFSPStoreKey, SPSFSPStringFormat, SPSFSPStringFormatMask, SPSFSPSurvey, SPSFSPSurveyCompanion, SPSFSPTemplate, SPSFSPTestNetworkConfig, SPSFSPTokenResponse, SPSFSPTokenResponseCompanion, SPSFSPZipCodeAddress, SPSFSPZipCodeAddressCompanion, SPSFSPrizeStatus, SPSKotlinAbstractCoroutineContextElement, SPSKotlinAbstractCoroutineContextKey<B, E>, SPSKotlinArray<T>, SPSKotlinByteArray, SPSKotlinByteIterator, SPSKotlinCancellationException, SPSKotlinEnum<E>, SPSKotlinEnumCompanion, SPSKotlinException, SPSKotlinIllegalStateException, SPSKotlinKTypeProjection, SPSKotlinKTypeProjectionCompanion, SPSKotlinKVariance, SPSKotlinNothing, SPSKotlinRuntimeException, SPSKotlinThrowable, SPSKotlinUnit, SPSKotlinx_coroutines_coreCoroutineDispatcher, SPSKotlinx_coroutines_coreCoroutineDispatcherKey, SPSKotlinx_datetimeDayOfWeek, SPSKotlinx_datetimeDayOfWeekNames, SPSKotlinx_datetimeDayOfWeekNamesCompanion, SPSKotlinx_datetimeLocalDate, SPSKotlinx_datetimeLocalDateCompanion, SPSKotlinx_datetimeLocalDateProgression, SPSKotlinx_datetimeLocalDateProgressionCompanion, SPSKotlinx_datetimeLocalDateRange, SPSKotlinx_datetimeLocalDateRangeCompanion, SPSKotlinx_datetimeMonth, SPSKotlinx_datetimeMonthNames, SPSKotlinx_datetimeMonthNamesCompanion, SPSKotlinx_datetimePadding, SPSKotlinx_io_coreBuffer, SPSKotlinx_serialization_coreSerialKind, SPSKotlinx_serialization_coreSerializersModule, SPSKotlinx_serialization_jsonClassDiscriminatorMode, SPSKotlinx_serialization_jsonJson, SPSKotlinx_serialization_jsonJsonConfiguration, SPSKotlinx_serialization_jsonJsonDefault, SPSKotlinx_serialization_jsonJsonElement, SPSKotlinx_serialization_jsonJsonElementCompanion, SPSKtor_client_coreHttpClient, SPSKtor_client_coreHttpClientCall, SPSKtor_client_coreHttpClientCallCompanion, SPSKtor_client_coreHttpClientConfig<T>, SPSKtor_client_coreHttpClientEngineConfig, SPSKtor_client_coreHttpReceivePipeline, SPSKtor_client_coreHttpReceivePipelinePhases, SPSKtor_client_coreHttpRequestBuilder, SPSKtor_client_coreHttpRequestBuilderCompanion, SPSKtor_client_coreHttpRequestData, SPSKtor_client_coreHttpRequestPipeline, SPSKtor_client_coreHttpRequestPipelinePhases, SPSKtor_client_coreHttpResponse, SPSKtor_client_coreHttpResponseContainer, SPSKtor_client_coreHttpResponseData, SPSKtor_client_coreHttpResponsePipeline, SPSKtor_client_coreHttpResponsePipelinePhases, SPSKtor_client_coreHttpSendPipeline, SPSKtor_client_coreHttpSendPipelinePhases, SPSKtor_client_coreProxyConfig, SPSKtor_eventsEventDefinition<T>, SPSKtor_eventsEvents, SPSKtor_httpContentType, SPSKtor_httpContentTypeCompanion, SPSKtor_httpHeaderValueParam, SPSKtor_httpHeaderValueWithParameters, SPSKtor_httpHeaderValueWithParametersCompanion, SPSKtor_httpHeadersBuilder, SPSKtor_httpHttpMethod, SPSKtor_httpHttpMethodCompanion, SPSKtor_httpHttpProtocolVersion, SPSKtor_httpHttpProtocolVersionCompanion, SPSKtor_httpHttpStatusCode, SPSKtor_httpHttpStatusCodeCompanion, SPSKtor_httpOutgoingContent, SPSKtor_httpURLBuilder, SPSKtor_httpURLBuilderCompanion, SPSKtor_httpURLProtocol, SPSKtor_httpURLProtocolCompanion, SPSKtor_httpUrl, SPSKtor_httpUrlCompanion, SPSKtor_utilsAttributeKey<T>, SPSKtor_utilsGMTDate, SPSKtor_utilsGMTDateCompanion, SPSKtor_utilsMonth, SPSKtor_utilsMonthCompanion, SPSKtor_utilsPipeline<TSubject, TContext>, SPSKtor_utilsPipelinePhase, SPSKtor_utilsStringValuesBuilderImpl, SPSKtor_utilsTypeInfo, SPSKtor_utilsWeekDay, SPSKtor_utilsWeekDayCompanion, SPSSmartPromoEvents;
 
 @protocol SPSFSPAPIService, SPSFSPAddressService, SPSFSPCampaignPlatformService, SPSFSPCampaignService, SPSFSPCartManager, SPSFSPCloseable, SPSFSPConfigIPrizes, SPSFSPConfigIState, SPSFSPCryptoService, SPSFSPReceiptService, SPSFSPSearchable, SPSFSPServiceProvider, SPSFSPSessionService, SPSFSPStoreService, SPSKotlinAnnotation, SPSKotlinAppendable, SPSKotlinAutoCloseable, SPSKotlinClosedRange, SPSKotlinCollection, SPSKotlinComparable, SPSKotlinContinuation, SPSKotlinContinuationInterceptor, SPSKotlinCoroutineContext, SPSKotlinCoroutineContextElement, SPSKotlinCoroutineContextKey, SPSKotlinFunction, SPSKotlinIterable, SPSKotlinIterator, SPSKotlinKAnnotatedElement, SPSKotlinKClass, SPSKotlinKClassifier, SPSKotlinKDeclarationContainer, SPSKotlinKType, SPSKotlinMapEntry, SPSKotlinOpenEndRange, SPSKotlinSequence, SPSKotlinSuspendFunction2, SPSKotlinx_coroutines_coreChildHandle, SPSKotlinx_coroutines_coreChildJob, SPSKotlinx_coroutines_coreCoroutineScope, SPSKotlinx_coroutines_coreDisposableHandle, SPSKotlinx_coroutines_coreFlow, SPSKotlinx_coroutines_coreFlowCollector, SPSKotlinx_coroutines_coreJob, SPSKotlinx_coroutines_coreParentJob, SPSKotlinx_coroutines_coreRunnable, SPSKotlinx_coroutines_coreSelectClause, SPSKotlinx_coroutines_coreSelectClause0, SPSKotlinx_coroutines_coreSelectInstance, SPSKotlinx_coroutines_coreSharedFlow, SPSKotlinx_coroutines_coreStateFlow, SPSKotlinx_datetimeDateTimeFormat, SPSKotlinx_datetimeDateTimeFormatBuilder, SPSKotlinx_datetimeDateTimeFormatBuilderWithDate, SPSKotlinx_datetimeDateTimeFormatBuilderWithYearMonth, SPSKotlinx_io_coreRawSink, SPSKotlinx_io_coreRawSource, SPSKotlinx_io_coreSink, SPSKotlinx_io_coreSource, SPSKotlinx_serialization_coreCompositeDecoder, SPSKotlinx_serialization_coreCompositeEncoder, SPSKotlinx_serialization_coreDecoder, SPSKotlinx_serialization_coreDeserializationStrategy, SPSKotlinx_serialization_coreEncoder, SPSKotlinx_serialization_coreKSerializer, SPSKotlinx_serialization_coreSerialDescriptor, SPSKotlinx_serialization_coreSerialFormat, SPSKotlinx_serialization_coreSerializationStrategy, SPSKotlinx_serialization_coreSerializersModuleCollector, SPSKotlinx_serialization_coreStringFormat, SPSKotlinx_serialization_jsonJsonNamingStrategy, SPSKtor_client_coreHttpClientEngine, SPSKtor_client_coreHttpClientEngineCapability, SPSKtor_client_coreHttpClientPlugin, SPSKtor_client_coreHttpRequest, SPSKtor_httpHeaders, SPSKtor_httpHttpMessage, SPSKtor_httpHttpMessageBuilder, SPSKtor_httpParameters, SPSKtor_httpParametersBuilder, SPSKtor_ioByteReadChannel, SPSKtor_ioCloseable, SPSKtor_ioJvmSerializable, SPSKtor_utilsAttributes, SPSKtor_utilsStringValues, SPSKtor_utilsStringValuesBuilder, SPSSmartPromoListener;
 
@@ -256,7 +256,8 @@ __attribute__((swift_name("FSPTestNetworkConfig")))
 + (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
 + (instancetype)fSPTestNetworkConfig __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) SPSFSPTestNetworkConfig *shared __attribute__((swift_name("shared")));
-- (void)enableMockServer __attribute__((swift_name("enableMockServer()")));
+- (void)enableMockServerPort:(int32_t)port __attribute__((swift_name("enableMockServer(port:)")));
+@property (readonly) int32_t DEFAULT_PORT __attribute__((swift_name("DEFAULT_PORT")));
 @end
 
 __attribute__((objc_subclassing_restricted))
@@ -1431,6 +1432,7 @@ __attribute__((swift_name("FSPLottie.Companion")))
 + (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) SPSFSPLottieCompanion *shared __attribute__((swift_name("shared")));
+- (SPSFSPLottie * _Nullable)bundledId:(NSString *)id __attribute__((swift_name("bundled(id:)")));
 - (id<SPSKotlinx_serialization_coreKSerializer>)serializer __attribute__((swift_name("serializer()")));
 @end
 
@@ -1785,6 +1787,7 @@ __attribute__((swift_name("FSPPrompt.Input")))
 - (BOOL)answerMatches __attribute__((swift_name("answerMatches()")));
 - (SPSFSPPromptInput *)doCopyMask:(NSString * _Nullable)mask type:(SPSFSPPromptInputType * _Nullable)type options:(NSArray<NSString *> * _Nullable)options answer:(NSArray<NSString *> * _Nullable)answer answerAdmission:(SPSFSPPromptInputAdmission *)answerAdmission answerRegex:(NSString * _Nullable)answerRegex answerErrorMessage:(NSString * _Nullable)answerErrorMessage image:(NSString * _Nullable)image alternativeAction:(NSString * _Nullable)alternativeAction placeholder:(NSString * _Nullable)placeholder __attribute__((swift_name("doCopy(mask:type:options:answer:answerAdmission:answerRegex:answerErrorMessage:image:alternativeAction:placeholder:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
+- (void)fillDefaultAnswer __attribute__((swift_name("fillDefaultAnswer()")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (BOOL)isEmpty __attribute__((swift_name("isEmpty()")));
 - (BOOL)isValid __attribute__((swift_name("isValid()")));
@@ -2001,6 +2004,7 @@ __attribute__((swift_name("FSPRoute.Companion")))
 + (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) SPSFSPRouteCompanion *shared __attribute__((swift_name("shared")));
+- (BOOL)keepsPromptOpenAction:(NSString * _Nullable)action __attribute__((swift_name("keepsPromptOpen(action:)")));
 - (NSString * _Nullable)pathOfAction:(NSString * _Nullable)action __attribute__((swift_name("pathOf(action:)")));
 @end
 
@@ -2130,6 +2134,7 @@ __attribute__((swift_name("FSPSurvey")))
 - (instancetype)initWithId:(NSString *)id pages:(NSArray<SPSFSPPrompt *> * _Nullable)pages __attribute__((swift_name("init(id:pages:)"))) __attribute__((objc_designated_initializer));
 @property (class, readonly, getter=companion) SPSFSPSurveyCompanion *companion __attribute__((swift_name("companion")));
 - (SPSFSPSurvey *)doCopyId:(NSString *)id pages:(NSArray<SPSFSPPrompt *> * _Nullable)pages __attribute__((swift_name("doCopy(id:pages:)")));
+- (SPSFSPSurvey *)deepCopy __attribute__((swift_name("deepCopy()")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (NSString *)description __attribute__((swift_name("description()")));
@@ -2307,6 +2312,7 @@ __attribute__((swift_name("FSPAPIService")))
  * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)uploadImageEndpoint:(NSString *)endpoint source:(id)source maxSize:(SPSInt * _Nullable)maxSize formFields:(NSDictionary<NSString *, id> * _Nullable)formFields completionHandler:(void (^)(SPSFSPResponse<SPSKotlinUnit *> * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("uploadImage(endpoint:source:maxSize:formFields:completionHandler:)")));
+@property (readonly) BOOL hasEndedSession __attribute__((swift_name("hasEndedSession")));
 @property NSString * _Nullable metadata __attribute__((swift_name("metadata")));
 @property void (^ _Nullable onForceSignOut)(void) __attribute__((swift_name("onForceSignOut")));
 @end
@@ -2382,6 +2388,7 @@ __attribute__((swift_name("FSPAPIServiceImpl")))
  * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)uploadImageEndpoint:(NSString *)endpoint source:(id)source maxSize:(SPSInt * _Nullable)maxSize formFields:(NSDictionary<NSString *, id> * _Nullable)formFields completionHandler:(void (^)(SPSFSPResponse<SPSKotlinUnit *> * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("uploadImage(endpoint:source:maxSize:formFields:completionHandler:)")));
+@property (readonly) BOOL hasEndedSession __attribute__((swift_name("hasEndedSession")));
 @property NSString * _Nullable metadata __attribute__((swift_name("metadata")));
 @property void (^ _Nullable onForceSignOut)(void) __attribute__((swift_name("onForceSignOut")));
 @end
@@ -2432,7 +2439,7 @@ __attribute__((swift_name("FSPCampaignService")))
  * @note This method converts instances of CancellationException to errors.
  * Other uncaught Kotlin exceptions are fatal.
 */
-- (void)choosePrizeBenefitId:(NSString *)benefitId giftId:(NSString * _Nullable)giftId groupId:(NSString * _Nullable)groupId completionHandler:(void (^)(SPSFSPResponse<SPSFSPPrizeItem *> * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("choosePrize(benefitId:giftId:groupId:completionHandler:)")));
+- (void)choosePrizeBenefitId:(NSString *)benefitId giftId:(NSString * _Nullable)giftId groupId:(NSString * _Nullable)groupId completionHandler:(void (^)(SPSFSPResponse<SPSFSPPrompt *> * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("choosePrize(benefitId:giftId:groupId:completionHandler:)")));
 
 /**
  * @note This method converts instances of CancellationException to errors.
@@ -2891,10 +2898,24 @@ __attribute__((swift_name("FSPSharedCartViewModel")))
 - (SPSFSPSharedCartViewModelState *)buildState __attribute__((swift_name("buildState()")));
 - (void)clear __attribute__((swift_name("clear()")));
 - (SPSFSPPrompt * _Nullable)confirmPrompt __attribute__((swift_name("confirmPrompt()")));
+- (SPSFSPSharedCartViewModelPromptTap *)promptTapOfAction:(NSString * _Nullable)action __attribute__((swift_name("promptTapOf(action:)")));
 - (void)redeemOnFinished:(void (^)(SPSFSPResponse<SPSKotlinUnit *> *))onFinished __attribute__((swift_name("redeem(onFinished:)")));
 - (void)reload __attribute__((swift_name("reload()")));
 - (void)removeOnePrize:(SPSFSPPrizeItem *)prize __attribute__((swift_name("removeOne(prize:)")));
 - (SPSFSPPrompt * _Nullable)successPrompt __attribute__((swift_name("successPrompt()")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("FSPSharedCartViewModel.PromptTap")))
+@interface SPSFSPSharedCartViewModelPromptTap : SPSKotlinEnum<SPSFSPSharedCartViewModelPromptTap *>
++ (instancetype)alloc __attribute__((unavailable));
++ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
+- (instancetype)initWithName:(NSString *)name ordinal:(int32_t)ordinal __attribute__((swift_name("init(name:ordinal:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
+@property (class, readonly) SPSFSPSharedCartViewModelPromptTap *redeem __attribute__((swift_name("redeem")));
+@property (class, readonly) SPSFSPSharedCartViewModelPromptTap *openRedemptions __attribute__((swift_name("openRedemptions")));
+@property (class, readonly) SPSFSPSharedCartViewModelPromptTap *nothing __attribute__((swift_name("nothing")));
++ (SPSKotlinArray<SPSFSPSharedCartViewModelPromptTap *> *)values __attribute__((swift_name("values()")));
+@property (class, readonly) NSArray<SPSFSPSharedCartViewModelPromptTap *> *entries __attribute__((swift_name("entries")));
 @end
 
 __attribute__((objc_subclassing_restricted))
@@ -2938,32 +2959,160 @@ __attribute__((swift_name("FSPSharedCartViewModel.State")))
 @end
 
 __attribute__((objc_subclassing_restricted))
-__attribute__((swift_name("FSPSharedPrizesViewModel")))
-@interface SPSFSPSharedPrizesViewModel : SPSFSPSharedViewModel<SPSFSPSharedPrizesViewModelState *>
-- (instancetype)initWithAction:(NSString * _Nullable)action serviceProvider:(id<SPSFSPServiceProvider> _Nullable)serviceProvider __attribute__((swift_name("init(action:serviceProvider:)"))) __attribute__((objc_designated_initializer));
+__attribute__((swift_name("FSPSharedInstantPrizeViewModel")))
+@interface SPSFSPSharedInstantPrizeViewModel : SPSFSPSharedViewModel<SPSKotlinUnit *>
+- (instancetype)initWithPrize:(SPSFSPPrize *)prize qrcode:(NSString * _Nullable)qrcode serviceProvider:(id<SPSFSPServiceProvider> _Nullable)serviceProvider __attribute__((swift_name("init(prize:qrcode:serviceProvider:)"))) __attribute__((objc_designated_initializer));
 - (instancetype)initWithInjectedServiceProvider:(id<SPSFSPServiceProvider> _Nullable)injectedServiceProvider __attribute__((swift_name("init(injectedServiceProvider:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 
 /**
  * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
 */
+- (SPSKotlinUnit *)buildState __attribute__((swift_name("buildState()")));
+- (void)onClosed __attribute__((swift_name("onClosed()")));
+- (void)playOnResult:(void (^)(SPSFSPResponse<SPSFSPSharedInstantPrizeViewModelPlay *> *))onResult __attribute__((swift_name("play(onResult:)")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("FSPSharedInstantPrizeViewModel.Action")))
+@interface SPSFSPSharedInstantPrizeViewModelAction : SPSKotlinEnum<SPSFSPSharedInstantPrizeViewModelAction *>
++ (instancetype)alloc __attribute__((unavailable));
++ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
+- (instancetype)initWithName:(NSString *)name ordinal:(int32_t)ordinal __attribute__((swift_name("init(name:ordinal:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
+@property (class, readonly) SPSFSPSharedInstantPrizeViewModelAction *playAgain __attribute__((swift_name("playAgain")));
+@property (class, readonly) SPSFSPSharedInstantPrizeViewModelAction *close __attribute__((swift_name("close")));
++ (SPSKotlinArray<SPSFSPSharedInstantPrizeViewModelAction *> *)values __attribute__((swift_name("values()")));
+@property (class, readonly) NSArray<SPSFSPSharedInstantPrizeViewModelAction *> *entries __attribute__((swift_name("entries")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("FSPSharedInstantPrizeViewModel.Play")))
+@interface SPSFSPSharedInstantPrizeViewModelPlay : SPSBase
+- (instancetype)initWithInstantPrize:(SPSFSPInstantPrize *)instantPrize prizeIndex:(int32_t)prizeIndex action:(SPSFSPSharedInstantPrizeViewModelAction *)action actionTitle:(NSString *)actionTitle __attribute__((swift_name("init(instantPrize:prizeIndex:action:actionTitle:)"))) __attribute__((objc_designated_initializer));
+- (SPSFSPSharedInstantPrizeViewModelPlay *)doCopyInstantPrize:(SPSFSPInstantPrize *)instantPrize prizeIndex:(int32_t)prizeIndex action:(SPSFSPSharedInstantPrizeViewModelAction *)action actionTitle:(NSString *)actionTitle __attribute__((swift_name("doCopy(instantPrize:prizeIndex:action:actionTitle:)")));
+- (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
+- (NSUInteger)hash __attribute__((swift_name("hash()")));
+- (NSString *)description __attribute__((swift_name("description()")));
+@property (readonly) SPSFSPSharedInstantPrizeViewModelAction *action __attribute__((swift_name("action")));
+@property (readonly) NSString *actionTitle __attribute__((swift_name("actionTitle")));
+@property (readonly) SPSFSPInstantPrize *instantPrize __attribute__((swift_name("instantPrize")));
+@property (readonly) int32_t prizeIndex __attribute__((swift_name("prizeIndex")));
+@property (readonly) SPSFSPInstantPrizeItem *prizeItem __attribute__((swift_name("prizeItem")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("FSPSharedPrizesViewModel")))
+@interface SPSFSPSharedPrizesViewModel : SPSFSPSharedViewModel<SPSFSPSharedPrizesViewModelState *>
+- (instancetype)initWithAction:(NSString * _Nullable)action serviceProvider:(id<SPSFSPServiceProvider> _Nullable)serviceProvider __attribute__((swift_name("init(action:serviceProvider:)"))) __attribute__((objc_designated_initializer));
+- (instancetype)initWithInjectedServiceProvider:(id<SPSFSPServiceProvider> _Nullable)injectedServiceProvider __attribute__((swift_name("init(injectedServiceProvider:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
+- (NSString * _Nullable)actionTitleOfPrize:(SPSFSPPrizeItem *)prize __attribute__((swift_name("actionTitleOf(prize:)")));
+- (BOOL)addSelectionToCart __attribute__((swift_name("addSelectionToCart()")));
+- (BOOL)addToCartPrize:(SPSFSPPrizeItem *)prize __attribute__((swift_name("addToCart(prize:)")));
+- (SPSFSPSharedPrizesViewModelAfterDetail *)afterDetailRedeemed:(BOOL)redeemed addedToCart:(BOOL)addedToCart __attribute__((swift_name("afterDetail(redeemed:addedToCart:)")));
+
+/**
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 - (SPSFSPSharedPrizesViewModelState *)buildState __attribute__((swift_name("buildState()")));
+- (BOOL)canOpenPrize:(SPSFSPPrizeItem *)prize __attribute__((swift_name("canOpen(prize:)")));
+- (NSString * _Nullable)cardActionTitleOfPrize:(SPSFSPPrizeItem *)prize __attribute__((swift_name("cardActionTitleOf(prize:)")));
+- (SPSFSPFeatureCard *)chooseCardOfPrize:(SPSFSPPrizeItem *)prize __attribute__((swift_name("chooseCardOf(prize:)")));
+- (void)clearSelection __attribute__((swift_name("clearSelection()")));
+- (SPSFSPSharedPrizesViewModelDestination * _Nullable)destinationOfPrize:(SPSFSPPrizeItem *)prize __attribute__((swift_name("destinationOf(prize:)")));
+- (SPSFSPSharedPrizesViewModelDetailTap *)detailTapOfPrize:(SPSFSPPrizeItem *)prize __attribute__((swift_name("detailTapOf(prize:)")));
+- (void)displayItems:(NSArray<SPSFSPPrizeItem *> *)items stampColumns:(int32_t)stampColumns __attribute__((swift_name("display(items:stampColumns:)")));
+- (void)redeemPrize:(SPSFSPPrizeItem *)prize onFinished:(void (^)(SPSFSPResponse<SPSFSPPrompt *> *))onFinished __attribute__((swift_name("redeem(prize:onFinished:)")));
+- (void)selectStampAtIndex:(int32_t)index __attribute__((swift_name("selectStampAt(index:)")));
 - (void)toggleLayout __attribute__((swift_name("toggleLayout()")));
 @property (readonly) id<SPSFSPConfigIPrizes> _Nullable config __attribute__((swift_name("config")));
+@property (readonly) NSString * _Nullable floatActionTitle __attribute__((swift_name("floatActionTitle")));
+@property (readonly) NSArray<SPSFSPPrizeItem *> * _Nullable items __attribute__((swift_name("items")));
+@property (readonly) SPSFSPPrize * _Nullable prize __attribute__((swift_name("prize")));
+@property (readonly) BOOL redeemsByOrder __attribute__((swift_name("redeemsByOrder")));
 @property (readonly) NSString * _Nullable route __attribute__((swift_name("route")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("FSPSharedPrizesViewModel.AfterDetail")))
+@interface SPSFSPSharedPrizesViewModelAfterDetail : SPSKotlinEnum<SPSFSPSharedPrizesViewModelAfterDetail *>
++ (instancetype)alloc __attribute__((unavailable));
++ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
+- (instancetype)initWithName:(NSString *)name ordinal:(int32_t)ordinal __attribute__((swift_name("init(name:ordinal:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
+@property (class, readonly) SPSFSPSharedPrizesViewModelAfterDetail *closeScreen __attribute__((swift_name("closeScreen")));
+@property (class, readonly) SPSFSPSharedPrizesViewModelAfterDetail *reload __attribute__((swift_name("reload")));
+@property (class, readonly) SPSFSPSharedPrizesViewModelAfterDetail *openCart __attribute__((swift_name("openCart")));
+@property (class, readonly) SPSFSPSharedPrizesViewModelAfterDetail *nothing __attribute__((swift_name("nothing")));
++ (SPSKotlinArray<SPSFSPSharedPrizesViewModelAfterDetail *> *)values __attribute__((swift_name("values()")));
+@property (class, readonly) NSArray<SPSFSPSharedPrizesViewModelAfterDetail *> *entries __attribute__((swift_name("entries")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("FSPSharedPrizesViewModel.Destination")))
+@interface SPSFSPSharedPrizesViewModelDestination : SPSKotlinEnum<SPSFSPSharedPrizesViewModelDestination *>
++ (instancetype)alloc __attribute__((unavailable));
++ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
+- (instancetype)initWithName:(NSString *)name ordinal:(int32_t)ordinal __attribute__((swift_name("init(name:ordinal:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
+@property (class, readonly) SPSFSPSharedPrizesViewModelDestination *choose __attribute__((swift_name("choose")));
+@property (class, readonly) SPSFSPSharedPrizesViewModelDestination *voucher __attribute__((swift_name("voucher")));
+@property (class, readonly) SPSFSPSharedPrizesViewModelDestination *detail __attribute__((swift_name("detail")));
++ (SPSKotlinArray<SPSFSPSharedPrizesViewModelDestination *> *)values __attribute__((swift_name("values()")));
+@property (class, readonly) NSArray<SPSFSPSharedPrizesViewModelDestination *> *entries __attribute__((swift_name("entries")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("FSPSharedPrizesViewModel.DetailTap")))
+@interface SPSFSPSharedPrizesViewModelDetailTap : SPSKotlinEnum<SPSFSPSharedPrizesViewModelDetailTap *>
++ (instancetype)alloc __attribute__((unavailable));
++ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
+- (instancetype)initWithName:(NSString *)name ordinal:(int32_t)ordinal __attribute__((swift_name("init(name:ordinal:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
+@property (class, readonly) SPSFSPSharedPrizesViewModelDetailTap *addToCart __attribute__((swift_name("addToCart")));
+@property (class, readonly) SPSFSPSharedPrizesViewModelDetailTap *confirm __attribute__((swift_name("confirm")));
+@property (class, readonly) SPSFSPSharedPrizesViewModelDetailTap *redeem __attribute__((swift_name("redeem")));
++ (SPSKotlinArray<SPSFSPSharedPrizesViewModelDetailTap *> *)values __attribute__((swift_name("values()")));
+@property (class, readonly) NSArray<SPSFSPSharedPrizesViewModelDetailTap *> *entries __attribute__((swift_name("entries")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("FSPSharedPrizesViewModel.Stamp")))
+@interface SPSFSPSharedPrizesViewModelStamp : SPSBase
+- (instancetype)initWithPoints:(int32_t)points prize:(SPSFSPPrizeItem * _Nullable)prize isStamped:(BOOL)isStamped isSelected:(BOOL)isSelected __attribute__((swift_name("init(points:prize:isStamped:isSelected:)"))) __attribute__((objc_designated_initializer));
+- (SPSFSPSharedPrizesViewModelStamp *)doCopyPoints:(int32_t)points prize:(SPSFSPPrizeItem * _Nullable)prize isStamped:(BOOL)isStamped isSelected:(BOOL)isSelected __attribute__((swift_name("doCopy(points:prize:isStamped:isSelected:)")));
+- (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
+- (NSUInteger)hash __attribute__((swift_name("hash()")));
+- (NSString *)description __attribute__((swift_name("description()")));
+@property (readonly) BOOL isSelected __attribute__((swift_name("isSelected")));
+@property (readonly) BOOL isStamped __attribute__((swift_name("isStamped")));
+@property (readonly) int32_t points __attribute__((swift_name("points")));
+@property (readonly) SPSFSPPrizeItem * _Nullable prize __attribute__((swift_name("prize")));
 @end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("FSPSharedPrizesViewModel.State")))
 @interface SPSFSPSharedPrizesViewModelState : SPSBase
-- (instancetype)initWithLayout:(SPSFSPPrizeLayout *)layout nextLayout:(SPSFSPPrizeLayout * _Nullable)nextLayout stampValue:(SPSInt * _Nullable)stampValue hasCart:(BOOL)hasCart __attribute__((swift_name("init(layout:nextLayout:stampValue:hasCart:)"))) __attribute__((objc_designated_initializer));
-- (SPSFSPSharedPrizesViewModelState *)doCopyLayout:(SPSFSPPrizeLayout *)layout nextLayout:(SPSFSPPrizeLayout * _Nullable)nextLayout stampValue:(SPSInt * _Nullable)stampValue hasCart:(BOOL)hasCart __attribute__((swift_name("doCopy(layout:nextLayout:stampValue:hasCart:)")));
+- (instancetype)initWithLayout:(SPSFSPPrizeLayout *)layout nextLayout:(SPSFSPPrizeLayout * _Nullable)nextLayout hasCart:(BOOL)hasCart tap:(SPSFSPSharedPrizesViewModelTap *)tap sections:(NSArray<SPSFSPPrizeSection *> *)sections stamps:(NSArray<SPSFSPSharedPrizesViewModelStamp *> *)stamps selectedPrize:(SPSFSPPrizeItem * _Nullable)selectedPrize selectionAction:(NSString * _Nullable)selectionAction __attribute__((swift_name("init(layout:nextLayout:hasCart:tap:sections:stamps:selectedPrize:selectionAction:)"))) __attribute__((objc_designated_initializer));
+- (SPSFSPSharedPrizesViewModelState *)doCopyLayout:(SPSFSPPrizeLayout *)layout nextLayout:(SPSFSPPrizeLayout * _Nullable)nextLayout hasCart:(BOOL)hasCart tap:(SPSFSPSharedPrizesViewModelTap *)tap sections:(NSArray<SPSFSPPrizeSection *> *)sections stamps:(NSArray<SPSFSPSharedPrizesViewModelStamp *> *)stamps selectedPrize:(SPSFSPPrizeItem * _Nullable)selectedPrize selectionAction:(NSString * _Nullable)selectionAction __attribute__((swift_name("doCopy(layout:nextLayout:hasCart:tap:sections:stamps:selectedPrize:selectionAction:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) BOOL hasCart __attribute__((swift_name("hasCart")));
 @property (readonly) SPSFSPPrizeLayout *layout __attribute__((swift_name("layout")));
 @property (readonly) SPSFSPPrizeLayout * _Nullable nextLayout __attribute__((swift_name("nextLayout")));
-@property (readonly) SPSInt * _Nullable stampValue __attribute__((swift_name("stampValue")));
+@property (readonly) NSArray<SPSFSPPrizeSection *> *sections __attribute__((swift_name("sections")));
+@property (readonly) SPSFSPPrizeItem * _Nullable selectedPrize __attribute__((swift_name("selectedPrize")));
+@property (readonly) NSString * _Nullable selectionAction __attribute__((swift_name("selectionAction")));
+@property (readonly) NSArray<SPSFSPSharedPrizesViewModelStamp *> *stamps __attribute__((swift_name("stamps")));
+@property (readonly) SPSFSPSharedPrizesViewModelTap *tap __attribute__((swift_name("tap")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("FSPSharedPrizesViewModel.Tap")))
+@interface SPSFSPSharedPrizesViewModelTap : SPSKotlinEnum<SPSFSPSharedPrizesViewModelTap *>
++ (instancetype)alloc __attribute__((unavailable));
++ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
+- (instancetype)initWithName:(NSString *)name ordinal:(int32_t)ordinal __attribute__((swift_name("init(name:ordinal:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
+@property (class, readonly) SPSFSPSharedPrizesViewModelTap *openPrize __attribute__((swift_name("openPrize")));
+@property (class, readonly) SPSFSPSharedPrizesViewModelTap *pickForCart __attribute__((swift_name("pickForCart")));
++ (SPSKotlinArray<SPSFSPSharedPrizesViewModelTap *> *)values __attribute__((swift_name("values()")));
+@property (class, readonly) NSArray<SPSFSPSharedPrizesViewModelTap *> *entries __attribute__((swift_name("entries")));
 @end
 
 __attribute__((objc_subclassing_restricted))

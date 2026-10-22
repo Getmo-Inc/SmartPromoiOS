@@ -82,8 +82,10 @@ extension SmartPromoCore.FSPOptInBaseFormView : UIKit.UIPickerViewDelegate, UIKi
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(nibName nibNameOrNil: Swift.String?, bundle nibBundleOrNil: Foundation.Bundle?)
   @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation.NSCoder)
 }
+extension SmartPromoCore.FSPPrizeHistoryViewController : UIKit.UITableViewDelegate {
+  @_Concurrency.MainActor @preconcurrency @objc dynamic public func tableView(_ tableView: UIKit.UITableView, viewForHeaderInSection section: Swift.Int) -> UIKit.UIView?
+}
 extension SmartPromoCore.FSPPrizeHistoryViewController : UIKit.UITableViewDataSource {
-  @objc @_Concurrency.MainActor @preconcurrency dynamic public func tableView(_ tableView: UIKit.UITableView, viewForHeaderInSection section: Swift.Int) -> UIKit.UIView?
   @_Concurrency.MainActor @preconcurrency @objc dynamic public func tableView(_ tableView: UIKit.UITableView, numberOfRowsInSection section: Swift.Int) -> Swift.Int
   @_Concurrency.MainActor @preconcurrency @objc dynamic public func tableView(_ tableView: UIKit.UITableView, cellForRowAt indexPath: Foundation.IndexPath) -> UIKit.UITableViewCell
 }
@@ -143,14 +145,15 @@ extension SmartPromoCore.FSPPrizeHistoryViewController : UIKit.UITableViewDataSo
   @objc deinit
 }
 @_inheritsConvenienceInitializers @objc @_Concurrency.MainActor @preconcurrency public class FSPFeatureHeaderView : UIKit.UIView {
-  @objc @_Concurrency.MainActor @preconcurrency public static let contentHeight: CoreFoundation.CGFloat
-  @objc @_Concurrency.MainActor @preconcurrency public static let contentTopPadding: CoreFoundation.CGFloat
-  @objc @_Concurrency.MainActor @preconcurrency public static let contentBottomPadding: CoreFoundation.CGFloat
   @objc @_Concurrency.MainActor @preconcurrency final public let headnoteLabel: UIKit.UILabel
   @objc @_Concurrency.MainActor @preconcurrency final public let titleLabel: UIKit.UILabel
   @objc @_Concurrency.MainActor @preconcurrency final public let messageLabel: UIKit.UILabel
   @objc @_Concurrency.MainActor @preconcurrency final public let iconView: UIKit.UIImageView
   @objc @_Concurrency.MainActor @preconcurrency final public let progressView: SmartPromoCore.FSPCircularProgressBarView
+  @objc @_Concurrency.MainActor @preconcurrency public var message: Foundation.NSAttributedString? {
+    @objc get
+    @objc set
+  }
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation.CGRect)
   @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation.NSCoder)
   @objc deinit
@@ -193,6 +196,7 @@ extension SmartPromoCore.FSPPrizeHistoryViewController : UIKit.UITableViewDataSo
   @objc deinit
 }
 @objc @_inheritsConvenienceInitializers @objcMembers public class FSPCartBottomSheet : ObjectiveC.NSObject {
+  @objc public var onRedeemed: (() -> Swift.Void)?
   @objc deinit
   @objc public func show(above: UIKit.UIViewController)
   @objc override dynamic public init()
@@ -206,7 +210,7 @@ extension SmartPromoCore.FSPPrizeHistoryViewController : UIKit.UITableViewDataSo
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation.CGRect)
   @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation.NSCoder)
   @discardableResult
-  @objc(bind:hasCart:themed:onAction:) @_Concurrency.MainActor @preconcurrency public func bind(prize: SmartPromoShared.FSPPrizeItem, hasCart: Swift.Bool, themed: any SmartPromoCore.FSPThemed, onAction: @escaping (SmartPromoShared.FSPPrizeItem) -> Swift.Void) -> Self
+  @objc(bind:actionTitle:themed:onAction:) @_Concurrency.MainActor @preconcurrency public func bind(prize: SmartPromoShared.FSPPrizeItem, actionTitle: Swift.String?, themed: any SmartPromoCore.FSPThemed, onAction: @escaping (SmartPromoShared.FSPPrizeItem) -> Swift.Void) -> Self
   @objc deinit
 }
 @objc @_inheritsConvenienceInitializers @objcMembers @_Concurrency.MainActor @preconcurrency public class FSPPrizeGridCell : SmartPromoCore.FSPPrizeCell {
@@ -230,7 +234,7 @@ extension SmartPromoCore.FSPPrizeHistoryViewController : UIKit.UITableViewDataSo
   @discardableResult
   @objc(bindStamped:points:themed:) @_Concurrency.MainActor @preconcurrency public func bind(stamped: Swift.Bool, points: Swift.Int, themed: any SmartPromoCore.FSPThemed) -> Self
   @discardableResult
-  @objc(bindPrize:alsoHolding:selected:themed:) @_Concurrency.MainActor @preconcurrency public func bind(prize: SmartPromoShared.FSPPrizeItem, alsoHolding otherPrizes: Swift.Int, selected: Swift.Bool, themed: any SmartPromoCore.FSPThemed) -> Self
+  @objc(bindPrize:selected:themed:) @_Concurrency.MainActor @preconcurrency public func bind(prize: SmartPromoShared.FSPPrizeItem, selected: Swift.Bool, themed: any SmartPromoCore.FSPThemed) -> Self
   @objc deinit
 }
 @objc @objcMembers @_Concurrency.MainActor @preconcurrency public class FSPPrizeCardView : UIKit.UIView {
@@ -238,7 +242,8 @@ extension SmartPromoCore.FSPPrizeHistoryViewController : UIKit.UITableViewDataSo
   @objc @_Concurrency.MainActor @preconcurrency public init(axis: UIKit.NSLayoutConstraint.Axis)
   @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation.NSCoder)
   @discardableResult
-  @objc(bind:hasCart:themed:) @_Concurrency.MainActor @preconcurrency public func bind(prize: SmartPromoShared.FSPPrizeItem, hasCart: Swift.Bool, themed: any SmartPromoCore.FSPThemed) -> Self
+  @objc(bind:actionTitle:themed:) @_Concurrency.MainActor @preconcurrency public func bind(prize: SmartPromoShared.FSPPrizeItem, actionTitle: Swift.String?, themed: any SmartPromoCore.FSPThemed) -> Self
+  @objc(tileHeightOf:actionTitle:themed:width:) @_Concurrency.MainActor @preconcurrency public static func tileHeight(of prize: SmartPromoShared.FSPPrizeItem, actionTitle: Swift.String?, themed: any SmartPromoCore.FSPThemed, width: CoreFoundation.CGFloat) -> CoreFoundation.CGFloat
   @objc deinit
 }
 extension UIKit.UIView {
