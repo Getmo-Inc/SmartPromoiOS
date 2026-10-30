@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/SmartPromoShared.framework/Headers/SmartPromoShared.h</key>
 		<data>
-		h5GWNZCjT2Aw+38oE9j+hhDeI5w=
+		0x88zNNe/4UD+L8glcZawwsT6ks=
 		</data>
 		<key>ios-arm64/SmartPromoShared.framework/Info.plist</key>
 		<data>
@@ -18,11 +18,11 @@
 		</data>
 		<key>ios-arm64/SmartPromoShared.framework/SmartPromoShared</key>
 		<data>
-		Y5HK4LHs7F7VZZ0GGPxcHIEGO8Q=
+		mNY8aSdY1Z1eZ/6UH9/o3NoGUUE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromoShared.framework/Headers/SmartPromoShared.h</key>
 		<data>
-		h5GWNZCjT2Aw+38oE9j+hhDeI5w=
+		0x88zNNe/4UD+L8glcZawwsT6ks=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromoShared.framework/Info.plist</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromoShared.framework/SmartPromoShared</key>
 		<data>
-		gfDfCpjANCLKDvOWz0y+kGKyufA=
+		ENqSCVrfwvJ3m3Ixd7hniE5MqZg=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -43,7 +43,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nkkWyA8LiCjbQJ9dHzGrFmv+rf3M2uzYL+XCqmWUmJM=
+			JlP4lM2q7HLn6I+Jy39nKfK9/QpDdSddYboYTmdPMJc=
 			</data>
 		</dict>
 		<key>ios-arm64/SmartPromoShared.framework/Info.plist</key>
@@ -64,14 +64,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ihb50ARqm5UO3hy90O4h8WRlrrEb30RvL6epyZt2wiA=
+			9vtzt5jHnM/FcrPOa6z3/WnlMNnNYpTJ1oKT4AGb5uk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SmartPromoShared.framework/Headers/SmartPromoShared.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nkkWyA8LiCjbQJ9dHzGrFmv+rf3M2uzYL+XCqmWUmJM=
+			JlP4lM2q7HLn6I+Jy39nKfK9/QpDdSddYboYTmdPMJc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SmartPromoShared.framework/Info.plist</key>
@@ -92,7 +92,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gUy4Gvo/slDgR2vaSWcmaVPJvj462VE89/4aLxfOGoI=
+			h4q1BWsc3ouVu81YOu6loVhoB4Tgsymw8sR5YYgOKVs=
 			</data>
 		</dict>
 	</dict>

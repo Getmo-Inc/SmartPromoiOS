@@ -231,8 +231,20 @@ FSP_PARSING_INTERFACE(SPSFSPConfig)
 @interface SPSFSPConfig (Migration)
 + (void)setGlobalConfig:(SPSFSPConfig * _Nullable)config;
 + (SPSFSPConfig * _Nullable)globalConfig NS_SWIFT_NAME(global());
+/// The label of the button that tries again what failed: the config's general message, or the SDK's wording
+/// while there is no config yet.
++ (NSString * _Nonnull)retryAction;
+/// The generic error, shown when a request fails without an error of its own — its title, its text and the button
+/// that closes it when there is nothing to try again: the config's general messages, or the SDK's wording while there
+/// is no config yet.
++ (NSString * _Nonnull)errorTitle;
++ (NSString * _Nonnull)errorMessage;
++ (NSString * _Nonnull)errorDismissAction;
 + (nonnull instancetype)new;
 + (BOOL)isRunningUITest;
+/// Lotties hold their last frame under `--UITest`, as on Android, so snapshots never catch one mid-animation. A
+/// test that also launches with `--PlayLotties` shows them moving: each plays once and stops on that same frame.
++ (BOOL)freezesLotties;
 @end
 
 // MARK: - FSPSharedSmartPromo
@@ -268,6 +280,7 @@ FSP_PARSING_INTERFACE(SPSFSPConfig)
 #define FSPSharedPrizesViewModelDestination SPSFSPSharedPrizesViewModelDestination
 #define FSPSharedPrizesViewModelAfterDetail SPSFSPSharedPrizesViewModelAfterDetail
 #define FSPSharedPrizesViewModelDetailTap SPSFSPSharedPrizesViewModelDetailTap
+#define FSPSharedPrizesViewModelCardAdd SPSFSPSharedPrizesViewModelCardAdd
 #define FSPSharedInstantPrizeViewModel   SPSFSPSharedInstantPrizeViewModel
 #define FSPSharedInstantPrizeViewModelPlay SPSFSPSharedInstantPrizeViewModelPlay
 #define FSPSharedInstantPrizeViewModelAction SPSFSPSharedInstantPrizeViewModelAction
@@ -285,6 +298,10 @@ FSP_PARSING_INTERFACE(SPSFSPConfig)
 
 @interface SPSFSPSharedInstantPrizeViewModel (Convenience)
 + (nonnull instancetype)makeWithPrize:(nonnull SPSFSPPrize *)prize qrcode:(nullable NSString *)qrcode;
+@end
+
+@interface SPSFSPSharedPrizeHistoryViewModel (Convenience)
++ (nonnull instancetype)make;
 @end
 
 // MARK: - Response typedefs

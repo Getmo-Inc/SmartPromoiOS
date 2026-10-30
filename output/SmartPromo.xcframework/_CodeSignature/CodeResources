@@ -14,11 +14,11 @@
 		</data>
 		<key>ios-arm64/SmartPromo.framework/Headers/SmartPromo.h</key>
 		<data>
-		e/kNnuZvFfoE0+gOixwOcRa0gWc=
+		Re0GFpzVavDhHk7n66qKfI5QtMM=
 		</data>
 		<key>ios-arm64/SmartPromo.framework/Info.plist</key>
 		<data>
-		EYclW/ZFPny/vz7dSp0DPC6G3yI=
+		DdmrwCdhNQ49dEq+jDcuKxmoFhs=
 		</data>
 		<key>ios-arm64/SmartPromo.framework/Modules/module.modulemap</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>ios-arm64/SmartPromo.framework/SmartPromo</key>
 		<data>
-		mlWTpIYIw1i/VrCfLgq2EO0KJ6g=
+		4eDF1ozJcxtIx/G0XNvBCS+xykw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromo.framework/Headers/FSPAddress.h</key>
 		<data>
@@ -38,11 +38,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromo.framework/Headers/SmartPromo.h</key>
 		<data>
-		e/kNnuZvFfoE0+gOixwOcRa0gWc=
+		Re0GFpzVavDhHk7n66qKfI5QtMM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromo.framework/Info.plist</key>
 		<data>
-		aE+4UK5NXoR/c7PuqonmxZe4Euk=
+		/7TCO7JOKNrfUlUD7AyY0EzLIyA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromo.framework/Modules/module.modulemap</key>
 		<data>
@@ -50,11 +50,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromo.framework/SmartPromo</key>
 		<data>
-		xtwgaWU01t3F+90GhKVCdGjtrn8=
+		KQyukpF8jZ0RnkDsvPEnBDDqZUo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromo.framework/_CodeSignature/CodeResources</key>
 		<data>
-		uyCS6KNxqxFk0v1mkECUb7jRpuc=
+		JIg0RhCO8kZxk8rnp2UtsZCmF5c=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -77,14 +77,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PVXHuDBqKOlIHSNKocLJdZWTR7x3ZacLycBlbPeK6Rs=
+			l/u4d00j1Ba8gqxElagYItNG8It9nJ/O3MsZpg1RsHU=
 			</data>
 		</dict>
 		<key>ios-arm64/SmartPromo.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R+/t9auTif3wT2ih1gpUjkzZMa0AUI9OJdnAL+/5aDM=
+			hOvtsu5gNljOgvn55D13C6UogqIgFM1FAmDJRsS2r/Y=
 			</data>
 		</dict>
 		<key>ios-arm64/SmartPromo.framework/Modules/module.modulemap</key>
@@ -98,7 +98,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KJOZsyILwykzC06kPUtqd5XpEwh4PEwnKe584sR/UuY=
+			QIxfdD0Q8IRSZDZZ0G2zcezx7HmwS3zMHaGPALeIlJQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SmartPromo.framework/Headers/FSPAddress.h</key>
@@ -119,14 +119,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PVXHuDBqKOlIHSNKocLJdZWTR7x3ZacLycBlbPeK6Rs=
+			l/u4d00j1Ba8gqxElagYItNG8It9nJ/O3MsZpg1RsHU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SmartPromo.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iFO3r6S4AE7Jlb9pW9zKNmciux61P/nKOqdFZa8GfmY=
+			K590f+yPefcGPyr47WgqAX1z+Xfiw9uLd/ccELB1F1Y=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SmartPromo.framework/Modules/module.modulemap</key>
@@ -140,14 +140,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cVp3WhmKoyuvFbs69p1YDfHQDT3tclbsr0e3r8Ie1qc=
+			1SJel6MvbLu+G7SOGoASEh7yzrNHZgkQ0/ZNY4L0AJM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SmartPromo.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			y+/68fpNlKUxFmVJU37FBILZFEpKW74PEtHg/ouFnfc=
+			GB/8CmHzXBjw3bCzSz1RJHDLJb20CHlqFOY4OJI2ht8=
 			</data>
 		</dict>
 	</dict>

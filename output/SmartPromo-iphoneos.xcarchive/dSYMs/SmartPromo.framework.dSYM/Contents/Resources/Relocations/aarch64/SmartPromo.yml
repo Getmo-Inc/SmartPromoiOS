@@ -1,54 +1,54 @@
 ---
 triple:          'arm64-apple-darwin'
-binary-path:     '/Users/busata/Library/Developer/Xcode/DerivedData/SmartPromo-azohlshtsznyujaqzbknbtrjubcm/Build/Intermediates.noindex/ArchiveIntermediates/SmartPromo/InstallationBuildProductsLocation/Library/Frameworks/SmartPromo.framework/SmartPromo'
+binary-path:     '/Users/busata/Library/Developer/Xcode/DerivedData/SmartPromo-eiplwakxuywhendaqwnnivhuivrc/Build/Intermediates.noindex/ArchiveIntermediates/SmartPromo/InstallationBuildProductsLocation/Library/Frameworks/SmartPromo.framework/SmartPromo'
 relocations:
-  - { offset: 0x6312D, size: 0x8, addend: 0x0, symName: _SmartPromoVersionString, symObjAddr: 0x0, symBinAddr: 0x5130, symSize: 0x0 }
-  - { offset: 0x63162, size: 0x8, addend: 0x0, symName: _SmartPromoVersionNumber, symObjAddr: 0x30, symBinAddr: 0x5160, symSize: 0x0 }
-  - { offset: 0x6319F, size: 0x8, addend: 0x0, symName: '-[FSPAddress zipCode]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0xC }
-  - { offset: 0x6329C, size: 0x8, addend: 0x0, symName: '-[FSPAddress zipCode]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0xC }
-  - { offset: 0x632D3, size: 0x8, addend: 0x0, symName: '-[FSPAddress setZipCode:]', symObjAddr: 0xC, symBinAddr: 0x400C, symSize: 0x8 }
-  - { offset: 0x63312, size: 0x8, addend: 0x0, symName: '-[FSPAddress streetName]', symObjAddr: 0x14, symBinAddr: 0x4014, symSize: 0xC }
-  - { offset: 0x63349, size: 0x8, addend: 0x0, symName: '-[FSPAddress setStreetName:]', symObjAddr: 0x20, symBinAddr: 0x4020, symSize: 0x8 }
-  - { offset: 0x63388, size: 0x8, addend: 0x0, symName: '-[FSPAddress streetNumber]', symObjAddr: 0x28, symBinAddr: 0x4028, symSize: 0xC }
-  - { offset: 0x633BF, size: 0x8, addend: 0x0, symName: '-[FSPAddress setStreetNumber:]', symObjAddr: 0x34, symBinAddr: 0x4034, symSize: 0x8 }
-  - { offset: 0x633FE, size: 0x8, addend: 0x0, symName: '-[FSPAddress complement]', symObjAddr: 0x3C, symBinAddr: 0x403C, symSize: 0xC }
-  - { offset: 0x63435, size: 0x8, addend: 0x0, symName: '-[FSPAddress setComplement:]', symObjAddr: 0x48, symBinAddr: 0x4048, symSize: 0x8 }
-  - { offset: 0x63474, size: 0x8, addend: 0x0, symName: '-[FSPAddress neighborhood]', symObjAddr: 0x50, symBinAddr: 0x4050, symSize: 0xC }
-  - { offset: 0x634AB, size: 0x8, addend: 0x0, symName: '-[FSPAddress setNeighborhood:]', symObjAddr: 0x5C, symBinAddr: 0x405C, symSize: 0x8 }
-  - { offset: 0x634EA, size: 0x8, addend: 0x0, symName: '-[FSPAddress city]', symObjAddr: 0x64, symBinAddr: 0x4064, symSize: 0xC }
-  - { offset: 0x63521, size: 0x8, addend: 0x0, symName: '-[FSPAddress setCity:]', symObjAddr: 0x70, symBinAddr: 0x4070, symSize: 0x8 }
-  - { offset: 0x63560, size: 0x8, addend: 0x0, symName: '-[FSPAddress state]', symObjAddr: 0x78, symBinAddr: 0x4078, symSize: 0xC }
-  - { offset: 0x63597, size: 0x8, addend: 0x0, symName: '-[FSPAddress setState:]', symObjAddr: 0x84, symBinAddr: 0x4084, symSize: 0x8 }
-  - { offset: 0x635D6, size: 0x8, addend: 0x0, symName: '-[FSPAddress .cxx_destruct]', symObjAddr: 0x8C, symBinAddr: 0x408C, symSize: 0x6C }
-  - { offset: 0x63654, size: 0x8, addend: 0x0, symName: '-[FSPConsumer cpf]', symObjAddr: 0x0, symBinAddr: 0x40F8, symSize: 0xC }
-  - { offset: 0x637F9, size: 0x8, addend: 0x0, symName: '-[FSPConsumer cpf]', symObjAddr: 0x0, symBinAddr: 0x40F8, symSize: 0xC }
-  - { offset: 0x63830, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setCpf:]', symObjAddr: 0xC, symBinAddr: 0x4104, symSize: 0x8 }
-  - { offset: 0x6386F, size: 0x8, addend: 0x0, symName: '-[FSPConsumer name]', symObjAddr: 0x14, symBinAddr: 0x410C, symSize: 0xC }
-  - { offset: 0x638A6, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setName:]', symObjAddr: 0x20, symBinAddr: 0x4118, symSize: 0x8 }
-  - { offset: 0x638E5, size: 0x8, addend: 0x0, symName: '-[FSPConsumer email]', symObjAddr: 0x28, symBinAddr: 0x4120, symSize: 0xC }
-  - { offset: 0x6391C, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setEmail:]', symObjAddr: 0x34, symBinAddr: 0x412C, symSize: 0x8 }
-  - { offset: 0x6395B, size: 0x8, addend: 0x0, symName: '-[FSPConsumer phone]', symObjAddr: 0x3C, symBinAddr: 0x4134, symSize: 0xC }
-  - { offset: 0x63992, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setPhone:]', symObjAddr: 0x48, symBinAddr: 0x4140, symSize: 0x8 }
-  - { offset: 0x639D1, size: 0x8, addend: 0x0, symName: '-[FSPConsumer gender]', symObjAddr: 0x50, symBinAddr: 0x4148, symSize: 0x8 }
-  - { offset: 0x63A08, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setGender:]', symObjAddr: 0x58, symBinAddr: 0x4150, symSize: 0x8 }
-  - { offset: 0x63A45, size: 0x8, addend: 0x0, symName: '-[FSPConsumer birthday]', symObjAddr: 0x60, symBinAddr: 0x4158, symSize: 0xC }
-  - { offset: 0x63A7C, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setBirthday:]', symObjAddr: 0x6C, symBinAddr: 0x4164, symSize: 0x8 }
-  - { offset: 0x63ABB, size: 0x8, addend: 0x0, symName: '-[FSPConsumer address]', symObjAddr: 0x74, symBinAddr: 0x416C, symSize: 0xC }
-  - { offset: 0x63AF2, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setAddress:]', symObjAddr: 0x80, symBinAddr: 0x4178, symSize: 0x8 }
-  - { offset: 0x63B31, size: 0x8, addend: 0x0, symName: '-[FSPConsumer .cxx_destruct]', symObjAddr: 0x88, symBinAddr: 0x4180, symSize: 0x60 }
-  - { offset: 0x63BCE, size: 0x8, addend: 0x0, symName: '-[SmartPromo initWithAccessKey:secretKey:isHomolog:]', symObjAddr: 0x0, symBinAddr: 0x41E0, symSize: 0xAC }
-  - { offset: 0x63C81, size: 0x8, addend: 0x0, symName: '-[SmartPromo initWithAccessKey:secretKey:isHomolog:]', symObjAddr: 0x0, symBinAddr: 0x41E0, symSize: 0xAC }
-  - { offset: 0x63CE8, size: 0x8, addend: 0x0, symName: '-[SmartPromo setDelegate:]', symObjAddr: 0xAC, symBinAddr: 0x428C, symSize: 0x8 }
-  - { offset: 0x63D29, size: 0x8, addend: 0x0, symName: '-[SmartPromo setConsumer:]', symObjAddr: 0xB4, symBinAddr: 0x4294, symSize: 0x500 }
-  - { offset: 0x63DBE, size: 0x8, addend: 0x0, symName: '-[SmartPromo setMetadata:]', symObjAddr: 0x5B4, symBinAddr: 0x4794, symSize: 0x30 }
-  - { offset: 0x63E05, size: 0x8, addend: 0x0, symName: '-[SmartPromo enableSwitchCampaignWithHeadnote:title:message:]', symObjAddr: 0x5E4, symBinAddr: 0x47C4, symSize: 0x28 }
-  - { offset: 0x63E6C, size: 0x8, addend: 0x0, symName: '-[SmartPromo go:viewController:]', symObjAddr: 0x60C, symBinAddr: 0x47EC, symSize: 0x8 }
-  - { offset: 0x63EBB, size: 0x8, addend: 0x0, symName: '-[SmartPromo goMultiWithHeadnote:title:message:viewController:]', symObjAddr: 0x614, symBinAddr: 0x47F4, symSize: 0x8 }
-  - { offset: 0x63F26, size: 0x8, addend: 0x0, symName: '-[SmartPromo goSwitch:]', symObjAddr: 0x61C, symBinAddr: 0x47FC, symSize: 0x8 }
-  - { offset: 0x63F67, size: 0x8, addend: 0x0, symName: '-[SmartPromo goSwitch:currentCampaignId:]', symObjAddr: 0x624, symBinAddr: 0x4804, symSize: 0x8 }
-  - { offset: 0x63FB6, size: 0x8, addend: 0x0, symName: '-[SmartPromo goScan:consumerId:viewController:]', symObjAddr: 0x62C, symBinAddr: 0x480C, symSize: 0x8 }
-  - { offset: 0x64013, size: 0x8, addend: 0x0, symName: '-[SmartPromo delegate]', symObjAddr: 0x634, symBinAddr: 0x4814, symSize: 0x18 }
-  - { offset: 0x6404A, size: 0x8, addend: 0x0, symName: '-[SmartPromo smartPromoCore]', symObjAddr: 0x64C, symBinAddr: 0x482C, symSize: 0x8 }
-  - { offset: 0x64081, size: 0x8, addend: 0x0, symName: '-[SmartPromo setSmartPromoCore:]', symObjAddr: 0x654, symBinAddr: 0x4834, symSize: 0x30 }
-  - { offset: 0x640C2, size: 0x8, addend: 0x0, symName: '-[SmartPromo .cxx_destruct]', symObjAddr: 0x684, symBinAddr: 0x4864, symSize: 0x2C }
+  - { offset: 0x63275, size: 0x8, addend: 0x0, symName: _SmartPromoVersionString, symObjAddr: 0x0, symBinAddr: 0x5130, symSize: 0x0 }
+  - { offset: 0x632AA, size: 0x8, addend: 0x0, symName: _SmartPromoVersionNumber, symObjAddr: 0x30, symBinAddr: 0x5160, symSize: 0x0 }
+  - { offset: 0x632E7, size: 0x8, addend: 0x0, symName: '-[FSPAddress zipCode]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0xC }
+  - { offset: 0x633E4, size: 0x8, addend: 0x0, symName: '-[FSPAddress zipCode]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0xC }
+  - { offset: 0x6341B, size: 0x8, addend: 0x0, symName: '-[FSPAddress setZipCode:]', symObjAddr: 0xC, symBinAddr: 0x400C, symSize: 0x8 }
+  - { offset: 0x6345A, size: 0x8, addend: 0x0, symName: '-[FSPAddress streetName]', symObjAddr: 0x14, symBinAddr: 0x4014, symSize: 0xC }
+  - { offset: 0x63491, size: 0x8, addend: 0x0, symName: '-[FSPAddress setStreetName:]', symObjAddr: 0x20, symBinAddr: 0x4020, symSize: 0x8 }
+  - { offset: 0x634D0, size: 0x8, addend: 0x0, symName: '-[FSPAddress streetNumber]', symObjAddr: 0x28, symBinAddr: 0x4028, symSize: 0xC }
+  - { offset: 0x63507, size: 0x8, addend: 0x0, symName: '-[FSPAddress setStreetNumber:]', symObjAddr: 0x34, symBinAddr: 0x4034, symSize: 0x8 }
+  - { offset: 0x63546, size: 0x8, addend: 0x0, symName: '-[FSPAddress complement]', symObjAddr: 0x3C, symBinAddr: 0x403C, symSize: 0xC }
+  - { offset: 0x6357D, size: 0x8, addend: 0x0, symName: '-[FSPAddress setComplement:]', symObjAddr: 0x48, symBinAddr: 0x4048, symSize: 0x8 }
+  - { offset: 0x635BC, size: 0x8, addend: 0x0, symName: '-[FSPAddress neighborhood]', symObjAddr: 0x50, symBinAddr: 0x4050, symSize: 0xC }
+  - { offset: 0x635F3, size: 0x8, addend: 0x0, symName: '-[FSPAddress setNeighborhood:]', symObjAddr: 0x5C, symBinAddr: 0x405C, symSize: 0x8 }
+  - { offset: 0x63632, size: 0x8, addend: 0x0, symName: '-[FSPAddress city]', symObjAddr: 0x64, symBinAddr: 0x4064, symSize: 0xC }
+  - { offset: 0x63669, size: 0x8, addend: 0x0, symName: '-[FSPAddress setCity:]', symObjAddr: 0x70, symBinAddr: 0x4070, symSize: 0x8 }
+  - { offset: 0x636A8, size: 0x8, addend: 0x0, symName: '-[FSPAddress state]', symObjAddr: 0x78, symBinAddr: 0x4078, symSize: 0xC }
+  - { offset: 0x636DF, size: 0x8, addend: 0x0, symName: '-[FSPAddress setState:]', symObjAddr: 0x84, symBinAddr: 0x4084, symSize: 0x8 }
+  - { offset: 0x6371E, size: 0x8, addend: 0x0, symName: '-[FSPAddress .cxx_destruct]', symObjAddr: 0x8C, symBinAddr: 0x408C, symSize: 0x6C }
+  - { offset: 0x6379C, size: 0x8, addend: 0x0, symName: '-[FSPConsumer cpf]', symObjAddr: 0x0, symBinAddr: 0x40F8, symSize: 0xC }
+  - { offset: 0x63941, size: 0x8, addend: 0x0, symName: '-[FSPConsumer cpf]', symObjAddr: 0x0, symBinAddr: 0x40F8, symSize: 0xC }
+  - { offset: 0x63978, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setCpf:]', symObjAddr: 0xC, symBinAddr: 0x4104, symSize: 0x8 }
+  - { offset: 0x639B7, size: 0x8, addend: 0x0, symName: '-[FSPConsumer name]', symObjAddr: 0x14, symBinAddr: 0x410C, symSize: 0xC }
+  - { offset: 0x639EE, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setName:]', symObjAddr: 0x20, symBinAddr: 0x4118, symSize: 0x8 }
+  - { offset: 0x63A2D, size: 0x8, addend: 0x0, symName: '-[FSPConsumer email]', symObjAddr: 0x28, symBinAddr: 0x4120, symSize: 0xC }
+  - { offset: 0x63A64, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setEmail:]', symObjAddr: 0x34, symBinAddr: 0x412C, symSize: 0x8 }
+  - { offset: 0x63AA3, size: 0x8, addend: 0x0, symName: '-[FSPConsumer phone]', symObjAddr: 0x3C, symBinAddr: 0x4134, symSize: 0xC }
+  - { offset: 0x63ADA, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setPhone:]', symObjAddr: 0x48, symBinAddr: 0x4140, symSize: 0x8 }
+  - { offset: 0x63B19, size: 0x8, addend: 0x0, symName: '-[FSPConsumer gender]', symObjAddr: 0x50, symBinAddr: 0x4148, symSize: 0x8 }
+  - { offset: 0x63B50, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setGender:]', symObjAddr: 0x58, symBinAddr: 0x4150, symSize: 0x8 }
+  - { offset: 0x63B8D, size: 0x8, addend: 0x0, symName: '-[FSPConsumer birthday]', symObjAddr: 0x60, symBinAddr: 0x4158, symSize: 0xC }
+  - { offset: 0x63BC4, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setBirthday:]', symObjAddr: 0x6C, symBinAddr: 0x4164, symSize: 0x8 }
+  - { offset: 0x63C03, size: 0x8, addend: 0x0, symName: '-[FSPConsumer address]', symObjAddr: 0x74, symBinAddr: 0x416C, symSize: 0xC }
+  - { offset: 0x63C3A, size: 0x8, addend: 0x0, symName: '-[FSPConsumer setAddress:]', symObjAddr: 0x80, symBinAddr: 0x4178, symSize: 0x8 }
+  - { offset: 0x63C79, size: 0x8, addend: 0x0, symName: '-[FSPConsumer .cxx_destruct]', symObjAddr: 0x88, symBinAddr: 0x4180, symSize: 0x60 }
+  - { offset: 0x63D16, size: 0x8, addend: 0x0, symName: '-[SmartPromo initWithAccessKey:secretKey:isHomolog:]', symObjAddr: 0x0, symBinAddr: 0x41E0, symSize: 0xAC }
+  - { offset: 0x63DC9, size: 0x8, addend: 0x0, symName: '-[SmartPromo initWithAccessKey:secretKey:isHomolog:]', symObjAddr: 0x0, symBinAddr: 0x41E0, symSize: 0xAC }
+  - { offset: 0x63E30, size: 0x8, addend: 0x0, symName: '-[SmartPromo setDelegate:]', symObjAddr: 0xAC, symBinAddr: 0x428C, symSize: 0x8 }
+  - { offset: 0x63E71, size: 0x8, addend: 0x0, symName: '-[SmartPromo setConsumer:]', symObjAddr: 0xB4, symBinAddr: 0x4294, symSize: 0x500 }
+  - { offset: 0x63F06, size: 0x8, addend: 0x0, symName: '-[SmartPromo setMetadata:]', symObjAddr: 0x5B4, symBinAddr: 0x4794, symSize: 0x30 }
+  - { offset: 0x63F4D, size: 0x8, addend: 0x0, symName: '-[SmartPromo enableSwitchCampaignWithHeadnote:title:message:]', symObjAddr: 0x5E4, symBinAddr: 0x47C4, symSize: 0x28 }
+  - { offset: 0x63FB4, size: 0x8, addend: 0x0, symName: '-[SmartPromo go:viewController:]', symObjAddr: 0x60C, symBinAddr: 0x47EC, symSize: 0x8 }
+  - { offset: 0x64003, size: 0x8, addend: 0x0, symName: '-[SmartPromo goMultiWithHeadnote:title:message:viewController:]', symObjAddr: 0x614, symBinAddr: 0x47F4, symSize: 0x8 }
+  - { offset: 0x6406E, size: 0x8, addend: 0x0, symName: '-[SmartPromo goSwitch:]', symObjAddr: 0x61C, symBinAddr: 0x47FC, symSize: 0x8 }
+  - { offset: 0x640AF, size: 0x8, addend: 0x0, symName: '-[SmartPromo goSwitch:currentCampaignId:]', symObjAddr: 0x624, symBinAddr: 0x4804, symSize: 0x8 }
+  - { offset: 0x640FE, size: 0x8, addend: 0x0, symName: '-[SmartPromo goScan:consumerId:viewController:]', symObjAddr: 0x62C, symBinAddr: 0x480C, symSize: 0x8 }
+  - { offset: 0x6415B, size: 0x8, addend: 0x0, symName: '-[SmartPromo delegate]', symObjAddr: 0x634, symBinAddr: 0x4814, symSize: 0x18 }
+  - { offset: 0x64192, size: 0x8, addend: 0x0, symName: '-[SmartPromo smartPromoCore]', symObjAddr: 0x64C, symBinAddr: 0x482C, symSize: 0x8 }
+  - { offset: 0x641C9, size: 0x8, addend: 0x0, symName: '-[SmartPromo setSmartPromoCore:]', symObjAddr: 0x654, symBinAddr: 0x4834, symSize: 0x30 }
+  - { offset: 0x6420A, size: 0x8, addend: 0x0, symName: '-[SmartPromo .cxx_destruct]', symObjAddr: 0x684, symBinAddr: 0x4864, symSize: 0x2C }
 ...

@@ -518,6 +518,39 @@ SWIFT_CLASS("_TtC14SmartPromoCore8FSPLabel")
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
 @end
 
+@class NSURL;
+@class SPSFSPLottie;
+SWIFT_CLASS("_TtC14SmartPromoCore13FSPLottieView")
+@interface FSPLottieView : UIView
+@property (nonatomic) BOOL loopAnimation;
+/// Zero holds the animation on its first frame: <code>play()</code> leaves it still.
+@property (nonatomic) CGFloat animationSpeed;
+/// Reports the animation’s own size to Auto Layout. Off for a view that only fills the space its
+/// constraints give it, such as a confetti overlay.
+@property (nonatomic) BOOL sizesToAnimation;
+@property (nonatomic) UIViewContentMode contentMode;
+@property (nonatomic, readonly) CGSize intrinsicContentSize;
+/// Called once the view has hidden itself for having nothing to show, for a layout that wraps it, such as a
+/// prompt’s padding, to close up around it too.
+@property (nonatomic, copy) void (^ _Nullable onCollapse)(void);
+- (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
+- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
+- (void)layoutSubviews;
+/// Downloads the animations ahead of the screens that show them, so each one appears with its screen.
++ (void)cacheAnimationsFromURLs:(NSArray<NSURL *> * _Nonnull)urls completion:(void (^ _Nonnull)(void))completion;
+/// The campaign’s animation for an id or, when the campaign has none, the SDK’s own copy of it. A first load
+/// that failed leaves no config, and its full-screen error still shows the bundled animation.
++ (SPSFSPLottie * _Nullable)lottieWithId:(NSString * _Nonnull)identifier SWIFT_WARN_UNUSED_RESULT;
+/// Hides the view for an id that neither the campaign nor the SDK has an animation for.
+- (void)setLottieById:(NSString * _Nonnull)identifier;
+/// One that fails to load, by an HTTP error or a body that is not a lottie, shows the SDK’s own copy of it,
+/// or hides the view when the SDK has none: never an empty square.
+- (void)setLottie:(SPSFSPLottie * _Nonnull)lottie;
+- (void)play;
+/// Rewinds to the first frame.
+- (void)stop;
+@end
+
 @class SPSFSPConsumerCore;
 SWIFT_CLASS("_TtC14SmartPromoCore20FSPOptInBaseFormView")
 @interface FSPOptInBaseFormView : FSPBaseOptInView
