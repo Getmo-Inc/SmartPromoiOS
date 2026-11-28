@@ -22114,21 +22114,21 @@
     {
       "filePath": "\/Users\/busata\/Projects\/Getmo\/Promo-release\/ios-smartpromo-core\/SmartPromoCore\/Views\/Optin\/ID\/FSPOptInIDView.swift",
       "kind": "StringLiteral",
-      "offset": 638,
+      "offset": 894,
       "length": 16,
       "value": "\"000.000.000-00\""
     },
     {
       "filePath": "\/Users\/busata\/Projects\/Getmo\/Promo-release\/ios-smartpromo-core\/SmartPromoCore\/Views\/Optin\/ID\/FSPOptInIDView.swift",
       "kind": "StringLiteral",
-      "offset": 685,
+      "offset": 941,
       "length": 5,
       "value": "\"CPF\""
     },
     {
       "filePath": "\/Users\/busata\/Projects\/Getmo\/Promo-release\/ios-smartpromo-core\/SmartPromoCore\/Views\/Optin\/ID\/FSPOptInIDView.swift",
       "kind": "BooleanLiteral",
-      "offset": 718,
+      "offset": 974,
       "length": 4,
       "value": "true"
     },

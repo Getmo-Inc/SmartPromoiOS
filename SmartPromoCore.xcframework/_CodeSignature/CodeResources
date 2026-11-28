@@ -158,7 +158,7 @@
 		</data>
 		<key>ios-arm64/SmartPromoCore.framework/Headers/SmartPromoCore.h</key>
 		<data>
-		mJDaMkzQNUL3+btDh4vl1SMmWrM=
+		9L0tB++io/LVgOvHwTFS3DDqR3A=
 		</data>
 		<key>ios-arm64/SmartPromoCore.framework/Headers/SmartPromoSharedAliases.h</key>
 		<data>
@@ -174,11 +174,11 @@
 		</data>
 		<key>ios-arm64/SmartPromoCore.framework/Info.plist</key>
 		<data>
-		N+D6UP5BsI+ezI/kqNuKwWXTeVI=
+		0zf1u1F7AHjzNK+zI321Iv4gmoc=
 		</data>
 		<key>ios-arm64/SmartPromoCore.framework/Modules/SmartPromoCore.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		4kvYknoDfirX23SnhU4vomJZCuc=
+		UWNXyuljLTWULgYS4Nb/qg2rbF4=
 		</data>
 		<key>ios-arm64/SmartPromoCore.framework/Modules/SmartPromoCore.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -202,7 +202,7 @@
 		</data>
 		<key>ios-arm64/SmartPromoCore.framework/SmartPromoCore</key>
 		<data>
-		ICrotDdjBbkFKKyA6SXOUJxDpys=
+		SI5DUjGc34PaIwcAH2eQlNP/KwI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/Assets.car</key>
 		<data>
@@ -358,7 +358,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/Headers/SmartPromoCore.h</key>
 		<data>
-		mJDaMkzQNUL3+btDh4vl1SMmWrM=
+		9L0tB++io/LVgOvHwTFS3DDqR3A=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/Headers/SmartPromoSharedAliases.h</key>
 		<data>
@@ -374,11 +374,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/Info.plist</key>
 		<data>
-		j6xWEMkkvbt2K6fqRUj+wH1pDFw=
+		HPBUeSweK42+nO7UncJZ8PgWuDk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/Modules/SmartPromoCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		N5NEtRbBgXXXKsqBDH6CfdpyiDE=
+		N152feQ97ZC/YblC6stIYAx4xQc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/Modules/SmartPromoCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -394,7 +394,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/Modules/SmartPromoCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		N5NEtRbBgXXXKsqBDH6CfdpyiDE=
+		N152feQ97ZC/YblC6stIYAx4xQc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/Modules/SmartPromoCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -418,11 +418,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/SmartPromoCore</key>
 		<data>
-		3hjX3JrijMz0mtx5Unk1kH/O1kE=
+		y5UXwxZIvUHuBzjewO8PNB1Dia8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/_CodeSignature/CodeResources</key>
 		<data>
-		k1IOg6KXz1c1aRRXVNUGBY+4fqE=
+		kEzeXYxCM1CZfYGGjSPD9k8Dh7g=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -697,7 +697,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2flT/WLwUU6h5V3KEDB6Rt8EVISHcxWo13nDDtypXVc=
+			U8LFkqna3xNbAvhwgdMLQXMzShKi+H3oBn+sbFsPoX8=
 			</data>
 		</dict>
 		<key>ios-arm64/SmartPromoCore.framework/Headers/SmartPromoSharedAliases.h</key>
@@ -725,14 +725,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0PHcs9NzbY3nZES9ghARtyZ5CD6gtCIHOeLra/bTJhw=
+			SFpGT923QLFM/noMIiwGdZT8ap1ToZDLWAG+DJS+Lho=
 			</data>
 		</dict>
 		<key>ios-arm64/SmartPromoCore.framework/Modules/SmartPromoCore.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GNgu9Wauakqu4jL/KJlJKtKffGB0GxoNR7xO8TL//2M=
+			fMpS1DZzpAzkcSIdlOA67LK0rz2m1mzqUkKd+4JU8KY=
 			</data>
 		</dict>
 		<key>ios-arm64/SmartPromoCore.framework/Modules/SmartPromoCore.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -774,7 +774,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yvfedQmDvuh3k5tZ4/pgQi0n+eUeMROntTdjaN3T0ko=
+			aYMowEz3rJynWLFJNW/BKOUEpakM2S5TTgnDaC75Bt4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/Assets.car</key>
@@ -1047,7 +1047,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2flT/WLwUU6h5V3KEDB6Rt8EVISHcxWo13nDDtypXVc=
+			U8LFkqna3xNbAvhwgdMLQXMzShKi+H3oBn+sbFsPoX8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/Headers/SmartPromoSharedAliases.h</key>
@@ -1075,14 +1075,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			p8fAHCDJQDV9ubuWsXElOA+7D/gkmmDw1cy7YY3LWNI=
+			ufqU/JovyL3LTqojBw/NcHvgWP3WeL50Mzbf6Y6Tl1Q=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/Modules/SmartPromoCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YDfvbhUWFiSe0TTe897cfEAR1fekG5KZGHMNIU8xKHo=
+			W4NHn1t6+wC832PEItB11nZJlfKNnUihQVbDSmNi3yQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/Modules/SmartPromoCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -1110,7 +1110,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YDfvbhUWFiSe0TTe897cfEAR1fekG5KZGHMNIU8xKHo=
+			W4NHn1t6+wC832PEItB11nZJlfKNnUihQVbDSmNi3yQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/Modules/SmartPromoCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -1152,14 +1152,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			smJgnFLcyvaS6A65KcCFeW0076fJKdZ5tfGSUnbQf78=
+			wAPQl/CStyoY7BM8ti273/8hkFtadRHDLodK+M6K4cE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SmartPromoCore.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pe56fZbz238FKY7fUEd50Is1hAfojKaASSP0wlb8RTU=
+			C5I3JQFM0OC2BZQlx3rH9zOt5kUgE/TydwKssHigzZY=
 			</data>
 		</dict>
 	</dict>
