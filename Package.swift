@@ -5,7 +5,7 @@ import PackageDescription
 let package = Package(
     name: "SmartPromo",
     platforms: [
-        .iOS(.v14)
+        .iOS(.v15)
     ],
     products: [
         .library(
